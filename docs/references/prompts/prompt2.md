@@ -37,7 +37,7 @@ Application Development Process Catalog — 工程・活動・タスクカタロ
 - 文書5：Phase Gate and Definition of Done Standard — 工程完了基準
   - https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/5.phase-gate-and-definition-of-done-standard.md
 - 文書6：Engineering Standards — 技術標準
-  - https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/6.engineering-standards.md
+  - https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/6.engineering-standards.md
 
 ### 追加参考資料
 
