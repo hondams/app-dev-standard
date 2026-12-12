@@ -10,10 +10,8 @@ https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/
 2-1.Application Development Process Master
 https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/2.1.application-development-process-master.md
 
-
 3. Development Artifact Catalog — 全成果物の定義・属性・依存関係
 https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/3.development-artifact-catalog.md
-
 
 4. Development Governance Standard — 変更・承認・品質・リスク管理規約
 https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/4.development-governance-standard.md
@@ -22,7 +20,7 @@ https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/
 https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/5.phase-gate-and-definition-of-done-standard.md
 
 6. Engineering Standards — 要求・設計・実装・テストなどの技術規約
-https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/5.phase-gate-and-definition-of-done-standard.md
+https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/6.engineering-standards.md
 
 や
 
