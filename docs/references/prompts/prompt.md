@@ -7,6 +7,10 @@ https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/
 2.-Application-Development-Process-Catalog-—-工程・活動・タスクの詳細カタログ
 https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/2.application-development-process-catalog.md
 
+2-1.Application Development Process Master
+https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/2.1.application-development-process-master.md
+
+
 3. Development Artifact Catalog — 全成果物の定義・属性・依存関係
 https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/3.development-artifact-catalog.md
 
@@ -17,14 +21,16 @@ https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/
 5. Phase Gate & Definition of Done Standard — 工程別の完了・承認基準
 https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/5.phase-gate-and-definition-of-done-standard.md
 
+6. Engineering Standards — 要求・設計・実装・テストなどの技術規約
+https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/5.phase-gate-and-definition-of-done-standard.md
+
 や
 
 標準的な規約、ルールなども参考に、
 網羅的に抽出して、徹底的に整理・分析して、
 
-6. Engineering Standards — 要求・設計・実装・テストなどの技術規約
+全15工程・20横断プロセスを対象にした、ID付きの完全なProcess / Activity / Taskマスタを構築してください。
 
-を定義してください。
 
 7. JSON Schema / YAML Definitions — 上記を機械的に検証・管理するためのスキーマ
 
