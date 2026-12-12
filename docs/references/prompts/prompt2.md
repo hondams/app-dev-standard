@@ -42,7 +42,7 @@ Application Development Process Catalog — 工程・活動・タスクカタロ
 ### 追加参考資料
 
 - Process / Activity / Taskの体系案、分析資料、定義案を確認してください。
-  - https://github.com/hondams/app-dev-standard/raw/refs/heads/main/docs/references/2.1.application-development-process-master.md
+  - https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/2.1.application-development-process-master.md
 
 これらは更新のための入力・参考資料です。既存標準との整合性を確認せず、そのまま転記してはいけません。
 
