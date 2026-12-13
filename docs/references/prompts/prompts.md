@@ -32,9 +32,16 @@ AI Agent Orchestrator を実現したいです。
 おすすめを教えてください。
 ```
 
-AI Agent Orchestrator Architecture Standard
-をMarkdown形式で、ChatGPTの応答から、コピー＆ペースできるような形で、作成したいです。
+```text
+AI Agent Orchestrator の構築方針・推奨アーキテクチャ
+https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/references/ai-agent-and-parallel-dev-standard/ai-agent-orchestrator.md
+
+を入力として、
+
 いろんなWebサイトを検索して、
 公式がアナウンスする情報なども参考に、
 網羅的に抽出して、徹底的に整理・分析して、
-おすすめを教えてください。
+
+AI Agent Orchestrator Architecture Standard
+をMarkdown形式で、ChatGPTの応答から、コピー＆ペースできるような形で、作成てください。
+```
