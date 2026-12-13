@@ -1,0 +1,5 @@
+## main...origin/main
+ M .chatgpt/repository-context/repository/repository-info.txt
+?? .chatgpt/repository-context/git/
+?? .chatgpt/repository-context/repository/repository-files.txt
+?? .chatgpt/repository-context/repository/repository-tree.txt
