@@ -1,6 +1,5 @@
-
 @echo off
-setlocal
+setlocal EnableExtensions
 
 rem ==================================================
 rem Repository Context Generator
@@ -14,135 +13,147 @@ if errorlevel 1 (
     exit /b 1
 )
 
-rem Verify Git repository
-git rev-parse --show-toplevel >nul 2>&1
+set "REPOSITORY_ROOT=%CD%"
 
-if errorlevel 1 (
-    echo ERROR: Current directory is not a Git repository.
-    popd
-    exit /b 1
-)
+rem Clear Git environment overrides within this script.
+rem GIT_DIR is reserved by Git and must not be used as an output variable.
+set "GIT_DIR="
+set "GIT_WORK_TREE="
+set "GIT_INDEX_FILE="
 
 rem Output directories
-set "OUTPUT_DIR=%CD%\.chatgpt\repository-context"
+set "OUTPUT_DIR=%REPOSITORY_ROOT%\.chatgpt\repository-context"
 set "REPOSITORY_DIR=%OUTPUT_DIR%\repository"
-set "GIT_DIR=%OUTPUT_DIR%\git"
-
-if not exist "%REPOSITORY_DIR%" mkdir "%REPOSITORY_DIR%"
-if not exist "%GIT_DIR%" mkdir "%GIT_DIR%"
+set "OUTPUT_GIT_DIR=%OUTPUT_DIR%\git"
 
 echo.
 echo ==================================================
 echo Generating Repository Context
 echo ==================================================
-echo Repository: %CD%
+echo Repository: %REPOSITORY_ROOT%
 echo Output:     %OUTPUT_DIR%
 echo.
 
 rem --------------------------------------------------
-rem 1. Repository information
+rem 1. Verify Git repository
 rem --------------------------------------------------
+
+git -C "%REPOSITORY_ROOT%" rev-parse --show-toplevel >nul 2>&1
+
+if errorlevel 1 (
+    echo ERROR: Not a Git repository.
+    goto :ERROR
+)
+
+rem --------------------------------------------------
+rem 2. Verify clean working tree
+rem --------------------------------------------------
+
+set "DIRTY="
+
+for /f "delims=" %%A in ('git -C "%REPOSITORY_ROOT%" status --porcelain --untracked-files=normal') do (
+    set "DIRTY=1"
+)
+
+if defined DIRTY (
+    echo ERROR: Uncommitted or untracked files detected.
+    echo.
+    git -C "%REPOSITORY_ROOT%" status --short
+    echo.
+    echo Please commit or remove all local changes before generating.
+    goto :ERROR
+)
+
+rem --------------------------------------------------
+rem 3. Create output directories
+rem --------------------------------------------------
+
+if not exist "%REPOSITORY_DIR%" (
+    mkdir "%REPOSITORY_DIR%"
+    if errorlevel 1 goto :ERROR
+)
+
+if not exist "%OUTPUT_GIT_DIR%" (
+    mkdir "%OUTPUT_GIT_DIR%"
+    if errorlevel 1 goto :ERROR
+)
+
+rem --------------------------------------------------
+rem 4. Repository information
+rem --------------------------------------------------
+
+echo [1/6] Generating repository information...
 
 (
     echo Repository Root:
-    git rev-parse --show-toplevel
+    git -C "%REPOSITORY_ROOT%" rev-parse --show-toplevel
     echo.
     echo Remote:
-    git remote -v
+    git -C "%REPOSITORY_ROOT%" remote -v
     echo.
     echo Current Branch:
-    git branch --show-current
+    git -C "%REPOSITORY_ROOT%" branch --show-current
     echo.
     echo HEAD Commit:
-    git rev-parse HEAD
+    git -C "%REPOSITORY_ROOT%" rev-parse HEAD
     echo.
     echo HEAD Commit Date:
-    git log -1 --format=%%cI
+    git -C "%REPOSITORY_ROOT%" log -1 --format=%%cI
     echo.
 ) > "%REPOSITORY_DIR%\repository-info.txt"
 
-if errorlevel 1 goto :error
+if errorlevel 1 goto :ERROR
 
 rem --------------------------------------------------
-rem 2. Repository file list
+rem 5. Repository files
 rem --------------------------------------------------
 
-git ls-files --cached > "%REPOSITORY_DIR%\repository-files.txt"
+echo [2/6] Generating repository file list...
 
-if errorlevel 1 goto :error
+rem Only Git-tracked files are included.
+git -C "%REPOSITORY_ROOT%" ls-files > "%REPOSITORY_DIR%\repository-files.txt"
 
-rem --------------------------------------------------
-rem 3. Repository tree / current file paths
-rem
-rem Includes:
-rem - Tracked files
-rem - Untracked files (excluding Git-ignored files)
-rem --------------------------------------------------
+if errorlevel 1 goto :ERROR
 
-git ls-files --cached --others --exclude-standard > "%REPOSITORY_DIR%\repository-tree.txt"
+echo [3/6] Generating repository tree...
 
-if errorlevel 1 goto :error
+rem Only files committed in HEAD are included.
+git -C "%REPOSITORY_ROOT%" ls-tree -r --name-only HEAD > "%REPOSITORY_DIR%\repository-tree.txt"
+
+if errorlevel 1 goto :ERROR
 
 rem --------------------------------------------------
-rem 4. Git status
+rem 6. Git information
 rem --------------------------------------------------
 
-git status --short --branch --untracked-files=all > "%GIT_DIR%\git-status.txt"
+echo [4/6] Generating Git status...
 
-if errorlevel 1 goto :error
+git -C "%REPOSITORY_ROOT%" status --short --branch > "%OUTPUT_GIT_DIR%\git-status.txt"
 
-rem --------------------------------------------------
-rem 5. Git branch
-rem --------------------------------------------------
+if errorlevel 1 goto :ERROR
 
-(
-    echo Current Branch:
-    git branch --show-current
-    echo.
-    echo Branch List:
-    git branch -vv
-) > "%GIT_DIR%\git-branch.txt"
+echo [5/6] Generating Git history...
 
-if errorlevel 1 goto :error
+git -C "%REPOSITORY_ROOT%" log -10 --date=iso --pretty=format:"%%h %%ad %%s" > "%OUTPUT_GIT_DIR%\git-log.txt"
+
+if errorlevel 1 goto :ERROR
 
 rem --------------------------------------------------
-rem 6. Latest commit information
+rem 7. Git differences
 rem --------------------------------------------------
 
-git log -10 --date=iso --pretty=format:"%%h %%ad %%s" > "%GIT_DIR%\git-log.txt"
+echo [6/6] Generating Git differences...
 
-if errorlevel 1 goto :error
+git -C "%REPOSITORY_ROOT%" diff HEAD > "%OUTPUT_GIT_DIR%\git-diff.txt"
 
-rem --------------------------------------------------
-rem 7. Unstaged changes
-rem --------------------------------------------------
+if errorlevel 1 goto :ERROR
 
-git diff --no-ext-diff --binary > "%GIT_DIR%\git-diff.txt"
+git -C "%REPOSITORY_ROOT%" diff --cached > "%OUTPUT_GIT_DIR%\git-diff-staged.txt"
 
-if errorlevel 1 goto :error
+if errorlevel 1 goto :ERROR
 
 rem --------------------------------------------------
-rem 8. Staged changes
-rem --------------------------------------------------
-
-git diff --cached --no-ext-diff --binary > "%GIT_DIR%\git-diff-staged.txt"
-
-if errorlevel 1 goto :error
-
-rem --------------------------------------------------
-rem 9. Untracked file list
-rem
-rem Note:
-rem Untracked file contents are not included here.
-rem Use Git Patch workflow for their contents.
-rem --------------------------------------------------
-
-git ls-files --others --exclude-standard > "%GIT_DIR%\git-untracked-files.txt"
-
-if errorlevel 1 goto :error
-
-rem --------------------------------------------------
-rem Completion
+rem Success
 rem --------------------------------------------------
 
 echo.
@@ -151,16 +162,27 @@ echo Repository Context Generated Successfully
 echo ==================================================
 echo.
 echo Repository: %REPOSITORY_DIR%
-echo Git:        %GIT_DIR%
+echo Git:        %OUTPUT_GIT_DIR%
+echo.
+echo Source:     Committed Git files only
+echo Working Tree: Clean
 echo.
 
 popd
 endlocal
 exit /b 0
 
-:error
+
+rem ==================================================
+rem Error handling
+rem ==================================================
+
+:ERROR
+
 echo.
+echo ==================================================
 echo ERROR: Failed to generate repository context.
+echo ==================================================
 echo.
 
 popd
