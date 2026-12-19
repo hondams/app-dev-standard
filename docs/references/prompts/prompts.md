@@ -75,7 +75,7 @@ AI Agent Execution & Coordination Standard
 ```
 
 ```text
-ISO/IEC/IEEE 15289と、それに関連する情報を徹底的に調査・整理・分析して、
+ISO/IEC/IEEE 29148と、それに関連する情報を徹底的に調査・整理・分析して、
 これらをしっかりと使いこなすためのガイドラインとしてまとめてください。
 ```
 
