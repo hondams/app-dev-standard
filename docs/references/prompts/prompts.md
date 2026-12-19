@@ -73,3 +73,12 @@ https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/docs/
 AI Agent Execution & Coordination Standard
 をMarkdown形式で、ChatGPTの応答から、コピー＆ペースできるような形で、作成てください。
 ```
+
+```text
+ISO/IEC/IEEE 12207と、それに関連する情報を徹底的に調査・整理・分析して、
+これらをしっかりと使いこなすためのガイドラインとしてまとめてください。
+```
+
+```text
+この情報は、どんなファイル名で、保存するのがいいですか？
+```
