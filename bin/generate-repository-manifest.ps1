@@ -37,7 +37,12 @@ if ($LASTEXITCODE -ne 0) {
 
 $commitSha = ([string]$commitOutput).Trim()
 
+if ($commitSha -notmatch '^(?:[0-9a-f]{40}|[0-9a-f]{64})$') {
+    throw "Invalid commit SHA format: $commitSha"
+}
+
 # Get tree SHA.
+
 $treeOutput = & git -C $repoRoot rev-parse "$commitSha^{tree}" 2>&1
 
 if ($LASTEXITCODE -ne 0) {
@@ -45,6 +50,10 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 $treeSha = ([string]$treeOutput).Trim()
+
+if ($treeSha -notmatch '^(?:[0-9a-f]{40}|[0-9a-f]{64})$') {
+    throw "Invalid tree SHA format: $treeSha"
+}
 
 # ------------------------------------------------------------
 # 3. Get repository metadata
@@ -84,45 +93,148 @@ if ($LASTEXITCODE -ne 0) {
     throw "Git tree listing failed."
 }
 
+if ($treeLines.Count -eq 0) {
+    throw "Git tree listing is empty."
+}
+
 $files = @()
+
+$seenPaths = New-Object 'System.Collections.Generic.List[string]'
 
 foreach ($line in $treeLines) {
 
     $line = [string]$line
 
-    # Format:
+    # Expected format:
     # mode type object_sha size<TAB>path
+    #
+    # IMPORTANT:
+    # The size field is right-aligned by Git.
+    # Multiple spaces must be accepted.
+    #
+    # Newline-containing Git paths cannot be represented
+    # safely by this line-oriented parser.
+    # Such entries cause generation to fail.
 
-    $tabIndex = $line.IndexOf("`t")
+    $match = [regex]::Match(
+        $line,
+        '^(?<mode>\d{6}) (?<type>\w+) (?<sha>(?:[0-9a-f]{40}|[0-9a-f]{64})) +(?<size>-|[0-9]+)`t(?<path>.+)$'
+    )
 
-    if ($tabIndex -lt 0) {
-        continue
+    if (-not $match.Success) {
+        throw "Unexpected or unsupported Git tree entry: $line"
     }
 
-    $metadata = $line.Substring(0, $tabIndex)
-    $path = $line.Substring($tabIndex + 1)
-
-    $parts = $metadata -split ' '
-
-    if ($parts.Count -lt 4) {
-        throw "Unexpected Git tree entry: $line"
-    }
-
-    $mode = $parts[0]
-    $objectType = $parts[1]
-    $blobSha = $parts[2]
-    $sizeText = $parts[3]
+    $mode = $match.Groups["mode"].Value
+    $objectType = $match.Groups["type"].Value
+    $blobSha = $match.Groups["sha"].Value
+    $sizeText = $match.Groups["size"].Value
+    $path = $match.Groups["path"].Value
 
     # Exclude the manifest itself to avoid self-reference.
+
     if ($path -eq ".chatgpt/repository-manifest.json") {
         continue
     }
 
+    if ($seenPaths.Contains($path)) {
+        throw "Duplicate repository path detected: $path"
+    }
+
+    $seenPaths.Add($path)
+
     $sizeBytes = $null
 
-    if ($sizeText -ne "-") {
-        $sizeBytes = [long]$sizeText
+    # --------------------------------------------------------
+    # 4.1 Verify Git object type
+    # --------------------------------------------------------
+
+    $typeOutput = & git -C $repoRoot cat-file -t $blobSha 2>&1
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "Git object could not be read: $path"
     }
+
+    $actualObjectType = ([string]$typeOutput).Trim()
+
+    if ($actualObjectType -ne $objectType) {
+        throw "Git object type mismatch: $path"
+    }
+
+    # --------------------------------------------------------
+    # 4.2 Verify actual blob size
+    # --------------------------------------------------------
+
+    if ($objectType -eq "blob") {
+
+        if ($sizeText -eq "-") {
+            throw "Blob size is missing: $path"
+        }
+
+        $listedSize = [long]0
+
+        $parseSuccess = [long]::TryParse(
+            $sizeText,
+            [System.Globalization.NumberStyles]::None,
+            [System.Globalization.CultureInfo]::InvariantCulture,
+            [ref]$listedSize
+        )
+
+        if (-not $parseSuccess) {
+            throw "Invalid listed file size: $path"
+        }
+
+        # Obtain the authoritative size from Git's object database.
+
+        $actualSizeOutput = & git -C $repoRoot cat-file -s $blobSha 2>&1
+
+        if ($LASTEXITCODE -ne 0) {
+            throw "Git blob size could not be determined: $path"
+        }
+
+        $actualSizeText = ([string]$actualSizeOutput).Trim()
+
+        $actualSize = [long]0
+
+        $sizeParseSuccess = [long]::TryParse(
+            $actualSizeText,
+            [System.Globalization.NumberStyles]::None,
+            [System.Globalization.CultureInfo]::InvariantCulture,
+            [ref]$actualSize
+        )
+
+        if (-not $sizeParseSuccess) {
+            throw "Invalid actual blob size: $path"
+        }
+
+        # Compare ls-tree size with cat-file size.
+
+        if ($listedSize -ne $actualSize) {
+            throw (
+                "File size mismatch: {0} " +
+                "(ls-tree={1}, cat-file={2})" -f
+                $path,
+                $listedSize,
+                $actualSize
+            )
+        }
+
+        $sizeBytes = $actualSize
+    }
+    else {
+
+        # Gitlinks (submodules) do not have ordinary blob sizes.
+
+        if ($sizeText -ne "-") {
+            throw "Unexpected size for non-blob object: $path"
+        }
+
+        $sizeBytes = $null
+    }
+
+    # --------------------------------------------------------
+    # 4.3 Add verified entry
+    # --------------------------------------------------------
 
     $files += [ordered]@{
         path        = $path
@@ -134,7 +246,35 @@ foreach ($line in $treeLines) {
 }
 
 # ------------------------------------------------------------
-# 5. Create manifest
+# 5. Validate collected entries
+# ------------------------------------------------------------
+
+Write-Host "Validating manifest entries..."
+
+if ($files.Count -ne $seenPaths.Count) {
+    throw "File count validation failed."
+}
+
+foreach ($file in $files) {
+
+    if ($file.object_type -eq "blob") {
+
+        if ($null -eq $file.size_bytes) {
+            throw "Blob size is missing: $($file.path)"
+        }
+
+        if ([long]$file.size_bytes -lt 0) {
+            throw "Invalid blob size: $($file.path)"
+        }
+
+        if ($file.blob_sha -notmatch '^(?:[0-9a-f]{40}|[0-9a-f]{64})$') {
+            throw "Invalid blob SHA: $($file.path)"
+        }
+    }
+}
+
+# ------------------------------------------------------------
+# 6. Create manifest
 # ------------------------------------------------------------
 
 $manifest = [ordered]@{
@@ -150,7 +290,29 @@ $manifest = [ordered]@{
 }
 
 # ------------------------------------------------------------
-# 6. Write JSON
+# 7. Serialize JSON
+# ------------------------------------------------------------
+
+$json = ConvertTo-Json -InputObject $manifest -Depth 10
+
+if ([string]::IsNullOrWhiteSpace($json)) {
+    throw "Manifest JSON serialization failed."
+}
+
+# Verify serialized JSON can be parsed.
+
+$validation = ConvertFrom-Json -InputObject $json
+
+if ($validation.file_count -ne $files.Count) {
+    throw "Serialized manifest file count mismatch."
+}
+
+if ($validation.files.Count -ne $files.Count) {
+    throw "Serialized manifest entries mismatch."
+}
+
+# ------------------------------------------------------------
+# 8. Write manifest atomically
 # ------------------------------------------------------------
 
 $outputDirectory = Join-Path $repoRoot ".chatgpt"
@@ -162,18 +324,75 @@ if (-not (Test-Path $outputDirectory)) {
         Out-Null
 }
 
-$json = ConvertTo-Json -InputObject $manifest -Depth 10
+$tempPath = Join-Path $outputDirectory (
+    ".repository-manifest.{0}.tmp" -f
+    [Guid]::NewGuid().ToString("N")
+)
 
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
-[System.IO.File]::WriteAllText(
-    $outputPath,
-    $json + [Environment]::NewLine,
-    $utf8NoBom
-)
+try {
+
+    # Write to a temporary file first.
+    # The existing manifest remains untouched until validation
+    # and serialization have completed successfully.
+
+    [System.IO.File]::WriteAllText(
+        $tempPath,
+        $json + [Environment]::NewLine,
+        $utf8NoBom
+    )
+
+    if (-not (Test-Path $tempPath -PathType Leaf)) {
+        throw "Temporary manifest file was not created."
+    }
+
+    # Verify the temporary file is valid UTF-8 JSON.
+
+    $writtenJson = [System.IO.File]::ReadAllText(
+        $tempPath,
+        [System.Text.Encoding]::UTF8
+    )
+
+    $writtenManifest = ConvertFrom-Json -InputObject $writtenJson
+
+    if ($writtenManifest.file_count -ne $files.Count) {
+        throw "Written manifest file count mismatch."
+    }
+
+    if ($writtenManifest.files.Count -ne $files.Count) {
+        throw "Written manifest entries mismatch."
+    }
+
+    # Replace the existing manifest only after all checks pass.
+
+    if ([System.IO.File]::Exists($outputPath)) {
+
+        [System.IO.File]::Replace(
+            $tempPath,
+            $outputPath,
+            $null
+        )
+    }
+    else {
+
+        [System.IO.File]::Move(
+            $tempPath,
+            $outputPath
+        )
+    }
+}
+finally {
+
+    # Remove temporary files if generation fails.
+
+    if ([System.IO.File]::Exists($tempPath)) {
+        [System.IO.File]::Delete($tempPath)
+    }
+}
 
 # ------------------------------------------------------------
-# 7. Report
+# 9. Report
 # ------------------------------------------------------------
 
 Write-Host ""
@@ -183,5 +402,6 @@ Write-Host "Branch     : $branch"
 Write-Host "Commit SHA : $commitSha"
 Write-Host "Tree SHA   : $treeSha"
 Write-Host "File count : $($files.Count)"
+Write-Host "Size check : PASSED"
 Write-Host "Output     : $outputPath"
 Write-Host ""
