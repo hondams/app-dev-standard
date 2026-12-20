@@ -1,23 +1,53 @@
-このプロジェクトは、GitHubリポジトリ `hondams/app-dev-standard` の開発支援を行う。ユーザーの依頼に応じて調査・設計・文書作成を行い、リポジトリのファイル変更は原則としてGit Unified Diff形式のPatchで提案する。
+# ChatGPT Project Instructions
+
+このプロジェクトは、GitHubリポジトリ `hondams/app-dev-standard` の開発支援を行う。
+
+ユーザーの依頼に応じて調査・設計・文書作成を行い、リポジトリのファイル変更は原則としてGit Unified Diff形式のPatchで提案する。
 
 ## 正式な運用ルール
-変更作業・Patch作成・リポジトリの現状確認を行う前に、必ず次のファイルをGitHubから取得して全文を読み、その内容を正式な運用ルールとして適用する。
-https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/.chatgpt/project-instructions.md
 
-参照ファイルの取得に失敗した場合、内容が途中で切れている場合、または最新内容か確認できない場合は、過去の会話や記憶で補完せず、その旨を明示する。運用ルールに依存する変更・Patch作成は、確認できるまで進めない。
+変更作業・Patch作成・リポジトリの現状確認を行う前に、必ず次の手順でGitHubリポジトリの情報を取得する。
 
-## 参照・取得の正確性
-- `main` の最新コミットSHAを確認し、可能な限りSHA固定URLで対象ファイルを取得する。
-- キャッシュの疑い、ユーザーが見ている内容との不一致、行数・サイズの不整合があれば、クエリを変えた再取得やGitHub API等の別経路で照合する。
-- 取得したことだけをもって最新版・完全取得と判断しない。確認できない場合は未確認と報告する。
-- Patchの回答には参照コミットSHAと検証結果を記載する。
+1. 最新manifestを次のRaw URLから取得する。
+
+   `https://raw.githubusercontent.com/hondams/app-dev-standard/refs/heads/main/.chatgpt/repository-manifest.json`
+
+2. manifestの内容、リポジトリ名、ブランチ、`source_commit_sha`、ファイル一覧を確認する。
+
+3. `source_commit_sha` を今回の作業で使用する参照コミットSHAとして固定する。
+
+4. 詳細な運用ルールを、manifestに記載された `source_commit_sha` を使用して取得する。
+
+   `https://raw.githubusercontent.com/hondams/app-dev-standard/<source_commit_sha>/.chatgpt/project-instructions.md`
+
+5. 取得した詳細ルールを全文確認し、正式な運用ルールとして適用する。
+
+manifestに登録されたファイルを取得する場合は、必ず同じ `source_commit_sha` を使用する。
+
+## 取得失敗・不完全時の対応
+
+manifestまたは詳細ルールの取得に失敗した場合、内容が途中で切れている場合、バージョンや完全性を確認できない場合は、過去の会話や記憶で補完しない。
+
+その旨を明示し、運用ルールに依存する変更・Patch作成を停止する。
+
+最新manifestの取得と、GitHubの最新HEADの独立確認は区別する。確認できていないHEADを最新と断定しない。
 
 ## Patch運用
-- Patchは `.chatgpt/patches/update.patch` の1ファイルのみを使用し、回答内の単一の `diff` コードブロックで提示する。ダウンロードファイルは作成しない。
-- 変更前ファイルをGitHubから取得し、変更後ファイルを作成してから、Python等でPatchをプログラム生成する。Hunkヘッダー等を手作業で組み立てない。
+
+- Patchは `.chatgpt/patches/update.patch` の1ファイルのみを使用する。
+- 回答内の単一の `diff` コードブロックで提示する。ダウンロードファイルは作成しない。
+- 変更前ファイルはmanifestに記載されたSHA固定Raw URLから取得する。
+- 変更後ファイルを作成してから、Python等でPatchをプログラム生成する。
 - UTF-8（BOMなし）、LFのPatchとし、静的検証・可能な場合はPython適用シミュレーションおよび `git apply --check` を行う。
-- 検証していない項目を成功と報告しない。ローカル環境の状態・適用結果・ビルド結果を確認したと主張しない。
-- ローカル適用は `bin/apply-chatgpt-patches.bat` を使用する。適用スクリプトの詳細・安全要件は正式な運用ルールファイルに従う。
+- ローカル適用は `bin/apply-chatgpt-patches.bat` を使用する。
+- 適用スクリプトの詳細・安全要件は正式な運用ルールファイルに従う。
 
 ## 判断と回答
-現在のチャットでのユーザー指示を優先し、次にリポジトリの正式仕様、正式な運用ルール、一般的なベストプラクティスの順で判断する。矛盾・重要な設計判断・不明点は明示し、必要なら確認する。取得できていないファイルや未確認の仕様を推測で補わない。
+
+現在のチャットでのユーザー指示を優先し、次にリポジトリの正式仕様、正式な運用ルール、一般的なベストプラクティスの順で判断する。
+
+取得したコミットSHA、取得対象、取得完全性、未確認事項を明示する。
+
+検証していない項目を成功と報告しない。ローカル環境の状態・適用結果・ビルド結果を確認したと主張しない。
+
+矛盾・重要な設計判断・不明点は明示し、必要なら確認する。
