@@ -3,9 +3,9 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "e6ce8cbd81a5bb828c7683c602e5989c06d1e631590613e22894393d7e07afbf",
-    "source_tree_sha":  "6c469eb317a24b4e61c35b948008684021751cb27b9c6c2aa4789d35d17473d3",
-    "generated_at_utc":  "2026-12-20T14:40:50.5713200Z",
+    "source_commit_sha":  "74886003fee28d674bccdc39250d1b6f5cab8f24f7d77ea58b1aa33674efe908",
+    "source_tree_sha":  "82967b6e31c4a280b774e2e21c6c9fe5b8a63a5f81a319dbc04d81c84e215b27",
+    "generated_at_utc":  "2026-12-20T14:41:49.8923131Z",
     "file_count":  130,
     "files":  [
                   {
@@ -75,8 +75,8 @@
                       "path":  "bin/generate-repository-manifest.ps1",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "7417ba8a6e29ca022535c0ee6f27c1969902a22ad77b0db93c546a3525238d5f",
-                      "size_bytes":  10638
+                      "blob_sha":  "99cbe5d43c4ae5bafe7a24124574ae82f69720dcfd6459277052a8f3d422c0f7",
+                      "size_bytes":  11008
                   },
                   {
                       "path":  "docs/references/ai-agent-and-parallel-dev-standard/ai-agent-and-parallel-development-standard.md",
