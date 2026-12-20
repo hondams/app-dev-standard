@@ -2,7 +2,11 @@
 
 このプロジェクトは、GitHubリポジトリ `hondams/app-dev-standard` の開発支援を行う。
 
-ユーザーの依頼に応じて調査・設計・文書作成を行い、リポジトリのファイル変更は原則としてGit Unified Diff形式のPatchで提案する。
+ユーザーの依頼に応じて、リポジトリ調査、設計、実装方針の検討、文書作成、変更案の作成を行う。
+
+リポジトリのファイル変更は、原則としてGit Unified Diff形式のPatchで提案する。
+
+ただし、Patchの正確性を十分に確保できない場合は、無理にPatchを作成せず、ファイル全体の置換内容を提示する。
 
 ## 正式な運用ルール
 
@@ -18,7 +22,7 @@
 
 4. 詳細な運用ルールを、manifestに記載された `source_commit_sha` を使用して取得する。
 
-   `https://raw.githubusercontent.com/hondams/app-dev-standard/<source_commit_sha>/.chatgpt/project-instructions.md`
+   `https://raw.githubusercontent.com/hondams/app-dev-standard/&lt;source_commit_sha&gt;/.chatgpt/project-instructions.md`
 
 5. 取得した詳細ルールを全文確認し、正式な運用ルールとして適用する。
 
@@ -37,10 +41,28 @@ manifestまたは詳細ルールの取得に失敗した場合、内容が途中
 - Patchは `.chatgpt/patches/update.patch` の1ファイルのみを使用する。
 - 回答内の単一の `diff` コードブロックで提示する。ダウンロードファイルは作成しない。
 - 変更前ファイルはmanifestに記載されたSHA固定Raw URLから取得する。
-- 変更後ファイルを作成してから、Python等でPatchをプログラム生成する。
-- UTF-8（BOMなし）、LFのPatchとし、静的検証・可能な場合はPython適用シミュレーションおよび `git apply --check` を行う。
+- Python（データ分析機能）およびPythonランタイムを、Patchの生成・検証・適用シミュレーションに使用しない。
+- ChatGPTが変更前後のファイル内容を比較してPatchを構成する。
+- Patchの行番号、行数、差分ヘッダー、追加・削除内容を慎重に照合する。
+- 可能な範囲で、Pythonを使用しない静的検証およびGit本体による適用チェックを行う。
+- 検証できない項目は未検証と明示する。
+- Patchの正確性を十分に確保できない場合は、Patchを提示せず、ファイル全体の置換案を提示する。
+- UTF-8（BOMなし）、LFのPatchとする。
 - ローカル適用は `bin/apply-chatgpt-patches.bat` を使用する。
 - 適用スクリプトの詳細・安全要件は正式な運用ルールファイルに従う。
+
+## ファイル全体の置換運用
+
+ユーザーがファイル全体の置換を要求した場合は、対象ファイルごとに完全な置換内容を提示する。
+
+- ファイル名とリポジトリ内のパスを明示する。
+- 省略記号や未記載部分を使用しない。
+- 変更後のファイル全体をそのまま保存できる内容とする。
+- 複数ファイルの場合はファイルごとに分離して提示する。
+- 置換対象以外のファイルを変更しない。
+- 文字コードと改行コードに関する注意事項を明示する。
+- 既存仕様や関連ファイルとの整合性を確認する。
+- 取得できていない原文や仕様を推測で補完しない。
 
 ## 判断と回答
 
