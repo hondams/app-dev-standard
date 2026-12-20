@@ -311,6 +311,7 @@ if ($validation.files.Count -ne $files.Count) {
     throw "Serialized manifest entries mismatch."
 }
 
+
 # ------------------------------------------------------------
 # 8. Write manifest atomically
 # ------------------------------------------------------------
@@ -324,18 +325,21 @@ if (-not (Test-Path $outputDirectory)) {
         Out-Null
 }
 
+$utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+
 $tempPath = Join-Path $outputDirectory (
     ".repository-manifest.{0}.tmp" -f
     [Guid]::NewGuid().ToString("N")
 )
 
-$utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+$backupPath = Join-Path $outputDirectory (
+    ".repository-manifest.{0}.bak" -f
+    [Guid]::NewGuid().ToString("N")
+)
 
 try {
 
     # Write to a temporary file first.
-    # The existing manifest remains untouched until validation
-    # and serialization have completed successfully.
 
     [System.IO.File]::WriteAllText(
         $tempPath,
@@ -343,11 +347,11 @@ try {
         $utf8NoBom
     )
 
-    if (-not (Test-Path $tempPath -PathType Leaf)) {
+    if (-not [System.IO.File]::Exists($tempPath)) {
         throw "Temporary manifest file was not created."
     }
 
-    # Verify the temporary file is valid UTF-8 JSON.
+    # Verify the temporary file is valid JSON.
 
     $writtenJson = [System.IO.File]::ReadAllText(
         $tempPath,
@@ -364,15 +368,21 @@ try {
         throw "Written manifest entries mismatch."
     }
 
-    # Replace the existing manifest only after all checks pass.
+    # Replace existing manifest with a backup.
 
     if ([System.IO.File]::Exists($outputPath)) {
 
         [System.IO.File]::Replace(
             $tempPath,
             $outputPath,
-            $null
+            $backupPath
         )
+
+        # Remove backup only after successful replacement.
+
+        if ([System.IO.File]::Exists($backupPath)) {
+            [System.IO.File]::Delete($backupPath)
+        }
     }
     else {
 
@@ -384,10 +394,19 @@ try {
 }
 finally {
 
-    # Remove temporary files if generation fails.
+    # Remove temporary files.
 
     if ([System.IO.File]::Exists($tempPath)) {
         [System.IO.File]::Delete($tempPath)
+    }
+
+    # Remove backup files only when the new manifest exists.
+
+    if (
+        [System.IO.File]::Exists($backupPath) -and
+        [System.IO.File]::Exists($outputPath)
+    ) {
+        [System.IO.File]::Delete($backupPath)
     }
 }
 

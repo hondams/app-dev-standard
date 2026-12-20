@@ -3,9 +3,9 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "ba9bd50df46d68183ad03998fbd42f4ae2531f9957f9f26bf2490305ef0621f9",
-    "source_tree_sha":  "bea14e49b5795257c3d43226dbfad16ff9de352df6c9ba1be95f649c7448c95d",
-    "generated_at_utc":  "2026-12-20T14:25:31.7248561Z",
+    "source_commit_sha":  "e6ce8cbd81a5bb828c7683c602e5989c06d1e631590613e22894393d7e07afbf",
+    "source_tree_sha":  "6c469eb317a24b4e61c35b948008684021751cb27b9c6c2aa4789d35d17473d3",
+    "generated_at_utc":  "2026-12-20T14:40:50.5713200Z",
     "file_count":  130,
     "files":  [
                   {
@@ -13,910 +13,910 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "cfa38f39b0008d19308a656c7102b13d9aa13a863c4eb7c2579e8de824275f98",
-                      "size_bytes":  0
+                      "size_bytes":  3117
                   },
                   {
                       "path":  ".chatgpt/project-instructions.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "97a50ed165d03297221f9867cf6e3fa75bc0ab7aa6ad41d4adab25744d9db211",
-                      "size_bytes":  0
+                      "size_bytes":  41874
                   },
                   {
                       "path":  ".gitattributes",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f316380d5188c5ae5ca7f0a2c4a6a37eda48b773586bdcc0758c152dfe41c7e1",
-                      "size_bytes":  0
+                      "size_bytes":  463
                   },
                   {
                       "path":  ".gitignore",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fd6f0865a1e016cdea162daea4f466a275acec43ed92a5f6b4b4078d4d242103",
-                      "size_bytes":  0
+                      "size_bytes":  4745
                   },
                   {
                       "path":  "LICENSE",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ed43975fbdc3084195eb94723b5f6df44eeeed1cdda7db0c7121edf5d84569ab",
-                      "size_bytes":  0
+                      "size_bytes":  11357
                   },
                   {
                       "path":  "README.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3cfaae3fc30042eaed80dc58fd4ae245546fcd52446b51b9c31a1d42f681c670",
-                      "size_bytes":  0
+                      "size_bytes":  18
                   },
                   {
                       "path":  "bin/apply-chatgpt-patches.bat",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "cdb2f21c1997ac45f7672a92fa51de2e05c724619dc03e92a7eb3be757d364c7",
-                      "size_bytes":  0
+                      "size_bytes":  1192
                   },
                   {
                       "path":  "bin/apply-chatgpt-patches.ps1",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "086de915ff057b83f658308f1e0b642411d36645b01e3e4b6b4e286670ed576f",
-                      "size_bytes":  0
+                      "size_bytes":  10647
                   },
                   {
                       "path":  "bin/generate-repository-manifest.bat",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "63b0bb6501431b2f9573d3b50cc4570f5d39caf147d77acfd3559dc1c36240f2",
-                      "size_bytes":  0
+                      "size_bytes":  407
                   },
                   {
                       "path":  "bin/generate-repository-manifest.ps1",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "9b1af706520dc67ef391a0d153120b725699ca0b94d53b40fb269969d3c790e6",
-                      "size_bytes":  0
+                      "blob_sha":  "7417ba8a6e29ca022535c0ee6f27c1969902a22ad77b0db93c546a3525238d5f",
+                      "size_bytes":  10638
                   },
                   {
                       "path":  "docs/references/ai-agent-and-parallel-dev-standard/ai-agent-and-parallel-development-standard.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ee2e6307b62d8531a12993f1d21bec61c7838fe7b8b82fcf55d4d53a50ab80a0",
-                      "size_bytes":  0
+                      "size_bytes":  97889
                   },
                   {
                       "path":  "docs/references/ai-agent-and-parallel-dev-standard/ai-agent-orchestrator-architecture-standard.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "382f69334d82d2ca006b04b981090fd32a9105eee9ff200d9b2c6e48fb2c5592",
-                      "size_bytes":  0
+                      "size_bytes":  84009
                   },
                   {
                       "path":  "docs/references/ai-agent-and-parallel-dev-standard/ai-agent-orchestrator.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3c252f8c0120d7b696d18593e70619f3d26f70f0f1c2e164234ec28bd8ef0571",
-                      "size_bytes":  0
+                      "size_bytes":  69634
                   },
                   {
                       "path":  "docs/references/ai-dev/ai-development-customization-standard.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "5e37fb1b8154557416713866ba1ae8692c493618d7d25ae21d105cc3014b84d3",
-                      "size_bytes":  0
+                      "size_bytes":  46155
                   },
                   {
                       "path":  "docs/references/app-dev-standard/0.app-dev-phases.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e79fcbf4e315dc85df191aa1c465f9878a34c3fd9f03ba10ff92559e2d74a402",
-                      "size_bytes":  0
+                      "size_bytes":  70618
                   },
                   {
                       "path":  "docs/references/app-dev-standard/1.application-development-lifecycle-standard.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0da2dfaf1a6a1e1c4770fbbd347e4fee13c993bef541886aa33ca416fa34ad43",
-                      "size_bytes":  0
+                      "size_bytes":  49801
                   },
                   {
                       "path":  "docs/references/app-dev-standard/2.1.application-development-process-master.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "aa2139e3c59e77e2e8c035fb83abc39b8eba9d665a15b8d9bfb83145ee3b56c7",
-                      "size_bytes":  0
+                      "size_bytes":  78750
                   },
                   {
                       "path":  "docs/references/app-dev-standard/2.application-development-process-catalog-draft-2.0.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ef02fca097ede4ef26e2042fbb7811e84bcdb3ced9077939151582d1c24dfd86",
-                      "size_bytes":  0
+                      "size_bytes":  70651
                   },
                   {
                       "path":  "docs/references/app-dev-standard/2.application-development-process-catalog.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d409f50f514687bd9ec7d471731d58160d8ab6e9bc5a46e4b21e44450aeaa4f7",
-                      "size_bytes":  0
+                      "size_bytes":  104652
                   },
                   {
                       "path":  "docs/references/app-dev-standard/3.development-artifact-catalog.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7da179fbf7226e3b9938bc3c90882369033753d306f27b99209c2f97354fa177",
-                      "size_bytes":  0
+                      "size_bytes":  79383
                   },
                   {
                       "path":  "docs/references/app-dev-standard/4.development-governance-standard.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a8b07ffca98961e86406a15f271566c2a25145e516bc10c7e5edfd6c0d19b52d",
-                      "size_bytes":  0
+                      "size_bytes":  69022
                   },
                   {
                       "path":  "docs/references/app-dev-standard/5.phase-gate-and-definition-of-done-standard.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9d54114056b707cb56020289fbaa08b7e4a6b7cd6bc23969644ab7e3d43908e9",
-                      "size_bytes":  0
+                      "size_bytes":  75365
                   },
                   {
                       "path":  "docs/references/app-dev-standard/6.engineering-standards.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "06f8facda89a0c084a4ecda3b4680a160bd77f31b45df844bfe242ea7c382c85",
-                      "size_bytes":  0
+                      "size_bytes":  81993
                   },
                   {
                       "path":  "docs/references/app-dev-standard/docs-structure.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "23a1094f6a57a3d440271926ec1c042c992a535579d089fa59a07468e123f394",
-                      "size_bytes":  0
+                      "size_bytes":  35745
                   },
                   {
                       "path":  "docs/references/app-dev-standard/software-development-standards-catalog.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6f15c7aa395d92fd22e5a95b764826f05febccbbb611a16f82d7cd8dde889cde",
-                      "size_bytes":  0
+                      "size_bytes":  71298
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/images/D61SGL0ozr4cZJwh92h4c7aC_b7rU__vYuzrd5N281v1phaqtoV3LUr2lrL9GEgT3zVA7C4hcDdEo9uy-xmi-vSXlmkJzX4oA0zXkVvC3F2AGmaXrFT-rut4uWgzdF1-h1-4THq19I-vnhTxEj5t46WJp.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2faf5a390739bf1e7226109bec82a591f6ad7749c9afea5acadd9b5b91269d57",
-                      "size_bytes":  0
+                      "size_bytes":  39342
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/images/FrvuqAf7j78IMi40c076Qf28yNnKMIeR_apOfDwK4fFpupGLKZ7lXqZEIa1oNwqNXjlglpKzZl2atMEg7Pq9dpASxwBvsMQnuUW-WaVXDh_Q0pyWTWNhROg85-GFCFY-iVVsNAW1lITZ_lFPhJ2YB.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ed5d3bbbede6d5c6f8ece18e954044573bc7918cb3acc7299d15e9e0f3f4ef28",
-                      "size_bytes":  0
+                      "size_bytes":  37822
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/images/SuJKJ9G-LgpxxYFBStwmpfkwfg-jcIk24rndj7sszrTFqzNl0GobOQjFqHW70V8IHFuCffREqiUYZDLfkDkQBLw62fUT2ylgOmnpb80HS5YlgI3TWCx4rUJdspdidG_zfbPqB58QsGiwUL6i5elfrD0xa.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6cc2109a897dd406fa3ebfdf8cc37497faa92044311ce630cf799dc30f650002",
-                      "size_bytes":  0
+                      "size_bytes":  60097
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/images/X0t7QFCPrjHg_oTuS7FiL4yIjCFOUVQZQ7h0FVMmIlk7qt38vnIQRgBwrwz6ErL31tRRxK92BxfVmfYKmtdKBoRAQR6-2c14x1g2GhtJNXqEhTa3JZXiDZKQn56FQobb-M9-gM-mV_H7uUNWOMLgpVuWT.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "28c80bd0c8f20765f89a65f0c9fc7f849c5508273c24d66e9a2df033419446d3",
-                      "size_bytes":  0
+                      "size_bytes":  61289
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/images/a9A_Sxt8shBp2sDpUhDHMvYZ3a7ydsUm3lbq0vf-sBGelxFFpymnFANmeoHBPMP0N97g55mAZYDSRLfL8iSGyV5PujWHe_sXxV3mW2oCom_ZMzNxioqKYvOwv5eqc20r2oQ1FVM3B6472MiCkBt5dg3ne.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "43f1eb36faec42d2ccf512e4de81e4f9ed0b8bd09386401825356e68bc6480a2",
-                      "size_bytes":  0
+                      "size_bytes":  74636
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/iso-iec-ieee-12207-implementation-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9aecdd5be822fe5a863c29a407f62dc6dfc529a941a1362961a33558d9084120",
-                      "size_bytes":  0
+                      "size_bytes":  58084
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-12207/iso-iec-ieee-12207-information-element-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "8667b4a2f9ccfd3aa2aca9c24f875b783368f2fc661c261e648a3ab4c48c3625",
-                      "size_bytes":  0
+                      "size_bytes":  55052
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-15289/iso-iec-ieee-15289-practical-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "221c9c2eee1c12d37295a151cc1dbebec989a99c23393dccdcbec81bd433d35d",
-                      "size_bytes":  0
+                      "size_bytes":  62095
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-26514/images/-JLn3ayBAOQF30rVyp12PKmSD6GcHIU2wps_1kEszvQ1caS44SWPKDI29Mf87v-is-xKWdEX1gmQumIAYHfX5x475zk0E2o6WrsCuHWfUi1E9DWt0zxlWpxwv7xKwssgAOxBSTG4NSJ6-exIX_3F7HCXF.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "b7e98ab01d85f2cec6bc3e0871c2fa6c814c146a1de6f9cbfdc017c2664a5cea",
-                      "size_bytes":  0
+                      "size_bytes":  166964
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-26514/images/f4ieAVOgyRF0n99CvXcvDgLE6ueriI5-rZey4zFMbLDjSPuD1RL0jhPLCWok2AoLOXon90o9zmfCEAwHjssI5bhD7FeyyN_-7PumeBTHpv20h0546Gx-klJ5p0B_39YI7AgpUMzX6r_PRUIpoEEq6UUDH.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "4e168036b80b0417d1b9ed791d015c8256dabf106f72d931d25966165a8b8448",
-                      "size_bytes":  0
+                      "size_bytes":  97401
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-26514/images/puY9mBskn2LBkfUD5eKe_EVKxKRGdOmJppafafq_b6OmomhReazntPDh0x2fcMBfj7VgSLzVUueCCb4YikZZyIdR4gp2Lz2xYe10zbxG8lfapUvpLoKe7YPlr4sgUqBHL31zGGPOG-dq9eNvkFv5lZ2Fs.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7d7c1e8acf0f34ea659a723ae84ea7a77593082e4e8a73401cf88c971862eed7",
-                      "size_bytes":  0
+                      "size_bytes":  83552
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-26514/images/qwygELZ0aAzhmGzoVRQ_yXkg51EqSo56iDk7cWHuL3vTJGlfNFhgkdgKUfVM_rlq47GikZEYbo6x5DLOECytnPy8Y58vL0MJj-cD8W40n8UZ0hiS7mhxcMLZy5eiCSdChWSiUPA17UvyFdPDTXlnHEJxE.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e95dbcac9b538a3c0ac59c1c5546ebc68945920dfa5d6307cd01e53452d15b69",
-                      "size_bytes":  0
+                      "size_bytes":  30839
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-26514/images/zeoqB0UkX9V0Xla-SN4gxiUExqwXTWwfytjrYUmnkF7HeLKYOZicEDekpzNme8F6VKg_9g4SZSwgLM-DSq3Brqo9MiGwmgN7mmjbsv9nUvYgxKGw_bR0JmDYSGAXok_eq7KE2jHTeDKT-L-faonAJn1TO.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a28cd47cddf96f28cd198f5efbfc1002796059a69332c7ed651bfa045588b0fa",
-                      "size_bytes":  0
+                      "size_bytes":  260481
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-26514/iso-iec-ieee-26514-practical-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "416ae524ffc00cdf114082fe8413958d268d9abb54a0f8aa0f3ea0535ea818eb",
-                      "size_bytes":  0
+                      "size_bytes":  59736
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-29148/images/G-_vg5uwmpd8pQJ1HRluDpP76cWoOiidn01siGN2rXqIkgxdFM7C2xJnYv0pGIerlugeQEdmRxWGwUHz46orq4R6W8OG8zVCEvyQ299vEtGBF4sY7uIfjHPykfiobWYKmSG6gliA89RPrkCpACy8De7zV.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "729ca0c196bb875f2b0ea69c3a281d941a8f50a6d975a877ed2da38614b592d3",
-                      "size_bytes":  0
+                      "size_bytes":  130593
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-29148/iso-iec-ieee-29148-implementation-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2ea62caf7b06c44c42df794cec85acf26963462572a732646cc2372854017202",
-                      "size_bytes":  0
+                      "size_bytes":  55527
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-29148/iso-iec-ieee-29148-requirements-engineering-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a4ec785768c8adc893be88e89a02edd180fc5fa1dcf00e44a606b22d76ae80cb",
-                      "size_bytes":  0
+                      "size_bytes":  72152
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-29148/iso-iec-ieee-29148-requirements-model.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ee5a92793049063702af885d633cb269678eb3a7444e39efa54d410fbc533e3a",
-                      "size_bytes":  0
+                      "size_bytes":  59046
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-29148/iso-iec-ieee-29148-requirements-quality-checklist.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "b269e6fcb9f9e82c2806989915551c558c1701b732fb3b1bf8451347fee97709",
-                      "size_bytes":  0
+                      "size_bytes":  66565
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-29148/iso-iec-ieee-29148-traceability-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fe4c67589975400ee52cfdd39bf02c0e077558a8286b74a8106f8d10ae75e9f6",
-                      "size_bytes":  0
+                      "size_bytes":  70411
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/6_mZJQ83kAwz_petZKnXi3-NHdj2stGI2RW36facIOsjHu80Gul4TZlvqfIWOtYuKYwvHuDm7Opr1KL0340m-vG8gHt3UufMPLAQ4ORLoK3lxxqZSRXGui44n0zQxFoS-BVX1Ikgfwz0memdWda1So7G_.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e9ade19d8ce303ec64e6be8131c7d705f0cd0365a513dbc20d21dbf14083aa6a",
-                      "size_bytes":  0
+                      "size_bytes":  64365
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/6q2ZtVm4UcvTNEF2epZLzI7FWZMWkAA8gb2fKQDQg9fGQA-22ODuZQotu_vVowf8wlF9XSv7eL1IdW6mcQSDSs5mDNMrEj83Gk7-tdF4J0j6DCVhJTISJCV2NvbWy3DhlS19oHtY71iyoJtatVWs2-PoV.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "175ca6317c2fc02f8db3f8bb4951850dfed5ded1954eb3ca897066ead59c7870",
-                      "size_bytes":  0
+                      "size_bytes":  14017
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/7hXwz-lWay9OcxnpbXyhVFb3SXlsW4RcrYQt1PUib4t9hGiuQP8DcMlTYlsRSxyCp-ObHjXHW4zD-tG8yEHOVhFNptxB3gA00i5Ofx-O9J8H4ozy2xfeCOwRALTEV9Hku73TpyNmoKbh4R0EFajTQp7xG.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7c26746fb54cce2e87b1c2f10e6b9b83aecbecdce14ec70826a8449762235a02",
-                      "size_bytes":  0
+                      "size_bytes":  26466
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/BpRw35om49YoLNQ1QJAdskxx7guaJHT7Z8AlIZ3MjkC8MrZYJSoyEHfG5EWZHjW76ivmPFYkiVLMTuSsqEuZ_Ncaz4Qc5-j6jIsPrDCPgsguhGETHPZNV2LSA7VMF5-YKYf4-jAWBcOnsQI5DCEfE8MX-.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "50da283393424192c11b3c9d97571e0e5d78bce993a3a7d2eea55e0111e23340",
-                      "size_bytes":  0
+                      "size_bytes":  280480
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/FM_lZS5ObyXJR8ekVGAfDsJIPDtE1om6U_PqA9CzouVCTGbYMWyr6cAc0zMRHLIq8RtzHg7y3j5s1NUkfh8pCWQXDx3-ql6etpIUpda6K5VtEv_-71xO2xODdpfI57TMUpYYUZJDP5JCJW_qVMBkJn9nn.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "cd054a24310b000fdbdf4c8ffe442b1115aa3ce88db5b8f0e98094e81ab991f3",
-                      "size_bytes":  0
+                      "size_bytes":  134599
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/NGRcm1xTZ2SjY5TezTbDGbavsEgaCos6-2I-2YvKkemWwfiD-rNlvMheaoiufiUAvvvZS7wpeuE8OWKwdtLI60JYDlDYHhettv9cdolrqN34gvr2j6IvFdITZR1L0_J6GNLYfRmtso90fOBEvwtz2Kvbt.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "99dabd1ba90aa3984e572b7dc591713bbd342cdcf6edbf2b87cbe827ec3eb46f",
-                      "size_bytes":  0
+                      "size_bytes":  244095
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/O9Z65-54Y6c7nYKId1-_kkEvjmcCL7m1diwFtJZoxjyhMzx7jtsZkWX1-u7eqQJGL40VwCDJDeDTJr2oHdkhVf08Gq62Q_C_QlCUqUW578mvdVWO1NbcisBxFe96-BgsIz1KISSR17IpvlPAv_IoIOBD_.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "4738223ea0e84c55dbcac996b193e44fbdfed486b1dc7641469b03e5371ec141",
-                      "size_bytes":  0
+                      "size_bytes":  14262
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/PyUGkYFoyGIHLfLNmzQKj0sFl1OjqH9NVWHhmCG5yjmUALEsuluVcQNVW94WqTdITz_XNMHSnPd8ZZOZ74m9yzdMQYr3C96qGvPe4sAP1E1DPyYOx2RRy9_aZKo2A41mF_vN1w7idH9JSXe76OEfAksdD.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6687063cfe8229c15fe90e06324292aecab947c5b3449da068777a30fd5c6969",
-                      "size_bytes":  0
+                      "size_bytes":  94728
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/TxCIB62WTro7mZ3FgmUNY7bHMFBLt8afbMsrvSNej9mnJRm7KZUCVEOhVmsza_CwNd9iQk5YqhLHvnETxt7oV2JQdC3swAkkXYNcA9x13mmfsckKQP9dy86HFPeAO3sC2EGt_6n22zJf3Fs1TOkbI (1).jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2cb3f27fd0a8fa9d11bcc480dc7e7e921e9ce388fcb2502aba0f0a6773855973",
-                      "size_bytes":  0
+                      "size_bytes":  121508
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/TxCIB62WTro7mZ3FgmUNY7bHMFBLt8afbMsrvSNej9mnJRm7KZUCVEOhVmsza_CwNd9iQk5YqhLHvnETxt7oV2JQdC3swAkkXYNcA9x13mmfsckKQP9dy86HFPeAO3sC2EGt_6n22zJf3Fs1TOkbIsJej.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2cb3f27fd0a8fa9d11bcc480dc7e7e921e9ce388fcb2502aba0f0a6773855973",
-                      "size_bytes":  0
+                      "size_bytes":  121508
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/X4a9gEzwaBSr9DFAe9c005qZcX6xU114sAHzuz6qmBJZOMPGipjF22Ee8X6M0TLYuGBsqSmQxMja9Jb6SqwQl6HE51aQQ9glGbdhnkhg0-REWNBTBHmA8NMUlZdN0YFD_cCcDYsH128hozA4RmfQeLU88.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "04f5e63009889ed702b9506a06e79a00345d558fe5f9ad0bbbacce6949d199fc",
-                      "size_bytes":  0
+                      "size_bytes":  215326
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/ZG9NUnX5RovRGgHdNVT_rI0L3JrYxoEQ_rZ2Vv1wV4r1Sm88SgR2GDDtsv3CJJ2OwoiJe36A1pEnInZDLmCm_lSLlZu3Vf5RhtUbqccxwT0UaRkd7oBsrge_wJi8PnEoqh4-2U1zVv63NFzVL8V1666Im.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "bb137ee33418c97738638be10b338cf3ef7330770a6dad744da0b1c078230954",
-                      "size_bytes":  0
+                      "size_bytes":  34112
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/aMRrs0HHfSpUlXqlYGwknc1LQMNhuixiRlBQBdOnAeqqSSY2unmh4YhdHygIaaY4ZJkYtnjymgndn8zsZHZ2p1ULQPCkJUdodsKapZ_C2jOKT9g00oockgyS7xJCfKX8o37pezLzD69UgeqNXxWvXlwXE.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "000e6a40e6529221838b455409c4ef7ff88fc43799a75e4a668f7ad9b7bb8d46",
-                      "size_bytes":  0
+                      "size_bytes":  97415
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/aVObRVy1rkOPQtBTSYbFx-2-mrw0KsRjn0dhf0QBCPNZft_6XVeuM_m9FfTK0GkdhiXHJbn4459M0t3sB3TanudkFSAunr_x85vCaxBLfTAx3RYGbCcam3Thae_m8mX09_TGfnxhIwuSj2TV28bEwqj9b.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "06775182b69d47dc217fa68bfe0c6e447ef772fe1d00e8638c5c2206109e4569",
-                      "size_bytes":  0
+                      "size_bytes":  29765
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/aknk3FKANpiiN_IWIjSii-VSgwa-opAoqpszZCSoZGLSPGeEtKgzkiaWdhybBgoVAKKHk5PDi-KUda2OTgMHPb_Jw5OuZuYUQ7_fpRRe82ATdaKTR5G-6cCbcVQhczz1En9IAEHC2Ws12G6vslsMK2WA1.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c6377fc8eecbcdfcb9423679a22e271dec8a6c46b0ce998eb3f79dc091675859",
-                      "size_bytes":  0
+                      "size_bytes":  65320
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/dv3OB-oUY-RZBNf2TPjZmn493I1ctUCskuPZ3747ZBrJNrMUt7KikJRlO6gzRxbkPkV7tmP9-xSq5acOp27a9cM8MzWAsLr0BquAuCLOsDoZrpd50J9jr1ytSDzbhRr_BdriW35-7O6PPmw6c55JgeG6r.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2d653f4366ffd272be854c4708da99f87a16b2618759ba3d68067ec43b343179",
-                      "size_bytes":  0
+                      "size_bytes":  132736
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/hn6vXkqMpp3pLr1AgFwQqDuGS-DucUNS5hBXBvaGW0HX4Ov5k6qs4QxR_oIJyJG79a5aNnKX9nDJ0rb6-e2olpLxyOgUdTD7k6FVAxPaD2zrYDbHeIZDO_28jxLSGCJMGeRZ8OfouW6rl0sv-cfLGdBzJ.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "aac243329cc4da906ca9f508e0d49d894e1cf255c93cd9eb7230058c89985a0e",
-                      "size_bytes":  0
+                      "size_bytes":  268616
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/i31cDHXrtrNyb7M_92106aqNXqXy6XkEQ4Oj6YcmQHkFV8wzbcDMXbyQkLa3zPR6iM0icBGE2QQsMlqjRd8eh8zqVMUfSTWlrLf9R5Jv6XfKY9cju-VoKUpBNsOvBoSahb5F_Q0qPpd3IqEGXDrsa0qS8.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "283226d77c01a7c6761694d1c3e1b6e697e2f2c16030eb425ce3a87611c36311",
-                      "size_bytes":  0
+                      "size_bytes":  30403
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/jOxqA3zbqszaxvfb6FHFfhyGS4IlnK4Ss3ValoR5DX-2dnfXopMo_K6-6cz5q3I9Z6k4ruSESxeSVnclENmXpxCTJlyJjwwoYZpxFkM5CBmBzSgpjxwMsc3s_6PrRgOx5JkrlDgKRCr13-EZhfP-AmAZU.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a6b48d1341d2556ce162efe2174a65c6ee77c0d299cd609d59ecc5a5fceda2f2",
-                      "size_bytes":  0
+                      "size_bytes":  81200
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/klZismVNcDlWsRHBLxnuMAvfwj46hqYoxc546JvpA6IwMeF_6cWUKO-_ObkWxTlGOw8mQ8NR5CLSiD47pCobpKpi9jy0fOZLm4xdEd1sUCBvnIes14ug2Xpz58pNqzhcYLEfebMgNr9g3cdcqbYXKrySL.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0649f493fe52a262c2778efde3fe6779bdd2788b003451a293980b3ea3ccf82e",
-                      "size_bytes":  0
+                      "size_bytes":  46824
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/m8CNBBZc7U_9hmeJVEGtwDAbsOwtBxI6P5Zg8It1IuA990plJh2vuKQlYgVVG40-KaKHbyM8AACQ_1Fj943hzx3zdJfXBPaqMG5DnBbkTWZKhJ51FFEDAfa84BmU0EHVZe_RTlBx5-qqO0ifrth6Aw_0u.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6166bee1ef59014aa88d93bce73cbcfeaedf7f6f8be74e70676527c3500cc852",
-                      "size_bytes":  0
+                      "size_bytes":  42646
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/mJcNQXnf8E-L8xiN1issiGMHZq5oYwuSt-zKiWAwPO2Frt5oTICC7oOZ6YrAH8qI89hFtpPUjIxWmlfqTNqld9jF6sM4bDJo3BgVk-Jh4xCEwrnLTm8w7xV9-f7j0wBSMGpdyDa323vGZwiINwkZ-Bhxm.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9e613b355b69bf48fd324c862f9b2e43cc17b831336afbc7c52f8b876fcd335f",
-                      "size_bytes":  0
+                      "size_bytes":  44944
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/pA81UM1tN6Z6qgsPSuZhi-XMkAyFhZHqHUatHc9eoX8Azily3ZTFbiDfLyoa9DHym4uTqY_i3XN4skp8cfsNTailXHWwQkKojzPuzj7Re1lS3g1puQMXMFb_fPcuAnIKRSepWpOtardMaFOZjPaRFyIvT.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0afba1098c88f645a18f2b4ed391dc631fbf85fd1a03362b9b88dc17e1b1e81e",
-                      "size_bytes":  0
+                      "size_bytes":  47719
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/pf02uV7wP4cDZIrSznbZRnuQzjU8gQgr8JkfE1In_OZFAgVGlKaj0MqjI7kGbC0g1FdIXCM-TxFZ9oFazIvvwrEzAR98VC5zf6HwtBp1U7B2MW0luvpYALbMj0inlwXGpVlN1r4QIU8-9ijS0GSuPC6BW.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f96f3780656e5b631efcc60bd2bcf43a2c971abc69608622f832991cf97d9336",
-                      "size_bytes":  0
+                      "size_bytes":  87301
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/qIFaB1cFcGpgUFXNHKmZS4dO0eg55SmRtRkLx4bikuOYHbUsNexMXJnIvOFd1o1UPE-6_VsLRUyKFCM-dQogKmvr_TUPQFKCKeOuSbq52rxb-Z-BH9A9uJSGBHMPPfctTrFBwA-3mAmd7gUXalLQD5Q7s.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6f6be6209c2f49e20c681e5f7b7daf1170117721458823f146ae6373c7f35562",
-                      "size_bytes":  0
+                      "size_bytes":  108362
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/qjRVMUtZAeqZBghgJavOWYT5Pr2s0H6QJmxujXkkZjMB5h2fTdBQo9JtQnzaQeF5ihzRdOwj2sfli0a5yOoXLe33jgV8S_moKz7U749y7Ep6COLToRJ-RhyGiAyBE7VvJkhmR1vvrfB6AahfpjHl2xFPW.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7b10ca0b52ed3dee8f7a9c09db2968b2d45021092b528607055965afad6513c1",
-                      "size_bytes":  0
+                      "size_bytes":  72825
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/raEBh2dELubm35y7VQj111EbJyAYRh2uODDQ9XEO_0JXEhDHOCqJchMf1ZcLCkkC-Qi3UQg0GJHV3AjYCO2N2bxdCJjx1e9tpDcNqWC5Dl_WRnhhZCViimQRn0A2OE9v4a3xjOywNUA5ZOaZzC3n6BUK5.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d0b284c75c88d0fc27231050613aebc3e8a16be55dd291b5c53186eca08574bf",
-                      "size_bytes":  0
+                      "size_bytes":  217757
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/sq616CZDRLG5QKCge3QM0g4KkIoLNkWANuSOKxoJQAfDVigE7Ay75nfrgGa3EQfA05dVgGupZKt1SvEPjTd1MIWq38WLIaE6W5-UnUkXjfu1mWB3Ib_eROJoPoV6kQv3QeQvNIhYm8hTq6LNg8nUnVBPS.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "67f4af97cf4cf43fe613316552a413058dc9047d8ee1ac4944bcb934a9c95bc1",
-                      "size_bytes":  0
+                      "size_bytes":  82119
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/images/v4fP2sY4o9NR2PljBxGtDXeJIqZ_Y4xpnG6HTKQ8mA6KbKGXoGks1YDo1ywlTm1O5WIlXbovkyvDLG-0fthLiLMy4VlFKy6eYWJ9MJB_I19-MdR7D5H-T5wnXoK_0XCq3cYljdFY6pZnSY2P7hk9vMNp8.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7231bd92a46ebc6dd63f373033c2c24d4a220f0b9e782545697d3e1360b1c0e1",
-                      "size_bytes":  0
+                      "size_bytes":  79510
                   },
                   {
                       "path":  "docs/references/iso-iec-ieee-42010/iso-iec-ieee-42010-architecture-description-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f1dd88ae77ea6383bf660c4c83d71778c8ca6f4f6faea49ce9e2dde935ca7e25",
-                      "size_bytes":  0
+                      "size_bytes":  69188
                   },
                   {
                       "path":  "docs/references/kerml/kerml-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "071a53674500e25fd9abafdd5f6ca464cc52b60e11e0d343f7c479e2603380d1",
-                      "size_bytes":  0
+                      "size_bytes":  57141
                   },
                   {
                       "path":  "docs/references/prompts/prompt.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fc3480878f3f805f22f8975ddea67bee3513559b6157fc14b6c019b46de7f6ca",
-                      "size_bytes":  0
+                      "size_bytes":  2016
                   },
                   {
                       "path":  "docs/references/prompts/prompt2.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "60328ced4d0818b3f5710271c16106297a1fb170dae7b7d5d4edf125ee6bab4a",
-                      "size_bytes":  0
+                      "size_bytes":  20293
                   },
                   {
                       "path":  "docs/references/prompts/prompts.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "936fc3173224fd6c30f08dd12cb48313f048bc874ad7350c614a3c4e440eb4fa",
-                      "size_bytes":  0
+                      "size_bytes":  3893
                   },
                   {
                       "path":  "docs/references/sysml/images/0BLzTPXKv-DdX4D_jsXIpZ8UE7RpLCHMDlsQBl2heW3fke7kt2qfDB0Bf7yA6DaqrYHVrLXHd-Uj86yoMy5pksSKiOeyr-JHQQTbSyALNDLRSTf4edAV1aqq4PbAmG26rNO1GCsCWqthljCFkRIYRYucmzi9GZbq_j0IR2.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "aa7b96908b105f2cad3889b00e5305a6ca610b13dc04fca8a51c898e6bb2f3e0",
-                      "size_bytes":  0
+                      "size_bytes":  46768
                   },
                   {
                       "path":  "docs/references/sysml/images/0TZxlwphuCAFKWJcrX9rbXJwx0ihplcGMGlHlkPUy6BaFI_mslaPMQHFnC3kcn8KMgwEhjjVU8xXW9F0evvrYHFRlFOZxkbctxlDy85swo3124mcmLbZHkN123XpMN9g079pqNUrSDHWnEFPa3NFkNQAUlYDXNVuwUk3TH.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0c7d6a0c3000c9acd794a0e88d46e964977a55588c33adb39929d585c0a6315f",
-                      "size_bytes":  0
+                      "size_bytes":  60932
                   },
                   {
                       "path":  "docs/references/sysml/images/0abl7yQp-pERD9OZ_q8Yg4Cv2mnsWCUF_33P_GMSKL_okH7x10Vmu0EHIa8l0Q1Cu5h8sMgV1eCovM_oA9Ia8cdcfg5XLJ6mvxXXAQ01OU9Uqvy6hCoJbj1ZVOKW_APUkYYX3PvFjWRdFL_VCtQbw0v6v_Z_pH-dXn_X9l.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3e902cb03a59b147654930bd20f72da459181e2ef36ae6707eba08ab47f37434",
-                      "size_bytes":  0
+                      "size_bytes":  47225
                   },
                   {
                       "path":  "docs/references/sysml/images/7yH9R0-oYlXj_0mUgtr_hjyRBSb-pzSDY3wehe8UGyhVl3A-5wWB_Ak5xZG-gvzZGpI6sZFex9Pg5udNUCARHVWb7262JNzsWvu14dYfTkmmQIsZHfrGK26Om9L6-8FQ5NI9Y3aJIX0UMF-o1YFYB6FCud6qHQHuvg0BgD.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3b582bed79dd7121b9690f769f7c11990a73fcb734768399535d499effaa4b43",
-                      "size_bytes":  0
+                      "size_bytes":  198849
                   },
                   {
                       "path":  "docs/references/sysml/images/9bF4PU9YdbCpwwCc232_NuQhmNcOFSu0YfuGN6qVhna7eWWOPuo-yq5jC1mqkXN56UyoOkdHBYOYr-wyRU4AUNsJg2rWQs2KJJtBI4jBVqLzAwuAuOiEhUomgJnNUMGIbIt1P5xdRNbhorIMnFn4KCZGriJTBuabZDzSiQ.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "15cdacfde775c82952c584427d6172d595239ed1cc3eddfa55b585ddd538473b",
-                      "size_bytes":  0
+                      "size_bytes":  116952
                   },
                   {
                       "path":  "docs/references/sysml/images/Ak4CZk-ds3uC01Vd2Qx_dt5JdqXfKZGvw51r-EbZ2pvncYQ3mws7zsC__cC7Uwjg4p2Ek4Gh85FWWyJUb9YtX0I1pL0tb4UF9PwtERGuf8lBcrA8NJcPfpbhx-WM7ZLa95wjbj9jQx0uxZ5S3plBxjgP1IOAcIyZWSpA3X.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a4951902f5bdf8b289b3cedc9cea5c4d301ebafaee09a1b0e1996eceb5ab1875",
-                      "size_bytes":  0
+                      "size_bytes":  168218
                   },
                   {
                       "path":  "docs/references/sysml/images/ArLrhuV4489diP2xjp1mMFbF2REcW5h16DumrQxPMhYm-9KiBhFzQrESk6vMW2-NCuJaP6ibAJEuhSHBqkDg9OxvGx69H3KUOBgGrdIdAsWnm2nESL5231IiA0hwY_CzoP4vOfDSN98R1R_5C1CjXaFtI.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7151b9ef8067c63a738fc404a92dfff5849180be3f287d301bc935aa443e362d",
-                      "size_bytes":  0
+                      "size_bytes":  69851
                   },
                   {
                       "path":  "docs/references/sysml/images/B9RowP-07I9JVGnD6RLp9eOD-NNOqF4z4ZwiYGeJG3k-NEEJU_K8j1OXwMubVLAmQjF32c0Q3Zee8FtK3cD_LGp7gmdZiYrtxK2CnylgKldE95cnX94WFMTQpmbGiPkEM_ttz-CjHoUAs1xHBzdEVnWc920PnesYIvfSnt.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "73acc2a61e9bd940af52e676af028e14b57ad82070d5251bcfb96346a9d873be",
-                      "size_bytes":  0
+                      "size_bytes":  55887
                   },
                   {
                       "path":  "docs/references/sysml/images/CfhPfZxqn6h7AduAne6oDS_zqLsR09w56tDGw_sEiSU_GUroCH7sfYkwGbc5LMayYcMIRyJtMI3Sww5EYaVlFewBG1b8UNR5LCngcurI7XXENXO7QEByvUljv1wVnIjX4nsy3_sDFmpEZJKoGAcZ_QOeivcWh7FQm8BUJw.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "66ed26655388933022202a9eb23aa61c9552d8654873d3f1511a07e155295512",
-                      "size_bytes":  0
+                      "size_bytes":  99927
                   },
                   {
                       "path":  "docs/references/sysml/images/Ewgb7VDKfid4Lz_9fLvQ9z1xjVXaq-QkBjiOFCea0tdn7cJCbJXQjcU0fUh4Ky2o2oL15s_tqe7rheLqVzcGaceenFT3f6cl78K8MvY-x28GkHMv4r4JmLcgYS39s2Dj6FrWYdUO3-f1_LPUVWlWJw-tu-5fJy1mtHpxfl.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d736115caa1f02b0b018b85d20bee1e21e1ac044597ed76216dea18699d3b9d7",
-                      "size_bytes":  0
+                      "size_bytes":  74506
                   },
                   {
                       "path":  "docs/references/sysml/images/GYOVdY4WP_rkK-rJ017Tmooe-XblgdrsAL4d2mICznj_8JRiNqVmKKEEwtQpQ7QvL7Sm9Vsrp5QLBWfzsnkJLx9bk3rm0AmpvfIIVmrpaJ_N9dwDgWmMbAnw5-qKtyESk80Tf-zsGPWbdhKmOu-i_x-Xjppn4MTo51KT4r.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "35fe846333bf1e3c6c0ade16e4c35ac8da53518ca8eef152a8f31ae6e34d71ff",
-                      "size_bytes":  0
+                      "size_bytes":  24308
                   },
                   {
                       "path":  "docs/references/sysml/images/GcxvqojblG25hxqOdWUSqXAvGH651LMNg8AFS8yBJ7twZcB1TWDIPkViBfN9XRazfkMtNrCLHyGipBkLZpdTUYirUC0s1es6ZkPR0bG0uh-LmDQ7r4nxjAV4oqe2wwN4DY7LuN5GouYpzsAfb13MkbiRg3LrlqSxN0LC_s.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "622ea3c6ed55d322f04ceb6a2f75fd5e35f936afb52522446da4c6cfb86d221b",
-                      "size_bytes":  0
+                      "size_bytes":  69677
                   },
                   {
                       "path":  "docs/references/sysml/images/Gf7Z_oVgS7iBchf4fr-NRXhcbWbVy7uzQhM444hyiKqcqqeywgGbG6FbRhb33ml_Gly2YKvc9X05w0ECIf_SwJr4ssEB459nXPVAKQFdZrn4HG0XLOcZTcg5GFTPKAXku7u1fPrQEq_HLiEgM_rt_wg8bPpQXxys1Hah8y.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "60e84795d6c3f47abfd3458d4ee4e3a45de556316a608ee98994bdf53021b040",
-                      "size_bytes":  0
+                      "size_bytes":  57734
                   },
                   {
                       "path":  "docs/references/sysml/images/IIzXRwQhUOvfBhBf_JjRcqsa4x0pFc1YfQPUnTQvTLYC_WWUCm81sDyTQKoEXzkd7184tbbZqsML3MT9q3GKNDR1nIVnyGW5Pf3aZ6bcgIO9XTtGXn8-0F-liplEHG392XCjy-u1_H33amn4gbHxyZoegBMUTAcQUyS-8D.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "889a1ae66b9acead8c5090752421ae37ebdb1d5e927f51dae80d472c881aca61",
-                      "size_bytes":  0
+                      "size_bytes":  35238
                   },
                   {
                       "path":  "docs/references/sysml/images/JUm6b-wBjlAqZDQRGalP5-D_xaFJ_3PbSTmglWSl6mnGXyE1P3VvdjMBDJyf0ePCifEMacZJMX3uIFK3c8V1i9hZOD2Qv4TW7lp0RDZLF-oyPwaA7aW05E0N_8caUB0YrdIHLn4hof6T4YJXlfpHaE3XBQNGsohVZ9ksSr.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3fccf07662b4ecd7b31b9b9055351ee5583a776d11e4f0a689a865e14ac7642c",
-                      "size_bytes":  0
+                      "size_bytes":  54096
                   },
                   {
                       "path":  "docs/references/sysml/images/Lj9JuL1x-mdG2O8JgOl4VxsV7GmcGLq8IxCZgYQkdCBVns7NBffIVCjTg5wWiuhdF5qadAXT3B-7ePJFFATH1XZ5ehFmfURL7DwH76d-O9EMkZ_tEReOtwDtKBoln2tRWRibVQQikYb6fVUf7AXNQtcfLIRwNLD7Xqd6u-.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "8a530b0899a19baf68f3980a5edd915a60dad0b472be8f7d574eb252272e5394",
-                      "size_bytes":  0
+                      "size_bytes":  113795
                   },
                   {
                       "path":  "docs/references/sysml/images/LkH5h2kAc9rN_ujBcTig_hMFWO9Z-Gg0vci5nZNIN9f7FP17sBqD4hD5AmYR9LivbWIhA0P-P54FcW9QA_ElP1acNAes6hy1_7D24nPuHKeWAsDV-HbLmYKx8aJkCEIHxfJkoqckxKJk7SPZJegQ03-grZ8IZz4BOEZgRb.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "bb5c0991b0cf3869e1e10481baf1ab01cdf5988368901df6a09eab194391930a",
-                      "size_bytes":  0
+                      "size_bytes":  237291
                   },
                   {
                       "path":  "docs/references/sysml/images/M5MjSPUZW3tP214bGQvAACvmL1esR80MAxHhryoLzj4MPL7iL_kpfpTAKNl5q2JeXYBqadEUnldawTmqarQ_lLMJAw_aEmTX8BoKb7IgJrBT_kSsWhu0Fop0_7j4KzHK0ZA3YQdPr3p0NsvBOU47XLJBANzBIcOp13GMZT.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a9b392b4c99cbd10db127c8f8aa0c96864a7c2fc49dc7a937f23aaa5a6656d5c",
-                      "size_bytes":  0
+                      "size_bytes":  72269
                   },
                   {
                       "path":  "docs/references/sysml/images/MtFG0FrVvTqT7EMGmEVL6Ops3kMLQE4A25FydwLBnB40Z4T8bfHsqkEJOKLbLLYijtCGj3_EcvCXL-UpXjvoqf-6Cl_K1N_MGUMEGpqLehwJLpfRXGQpErlgQQR0829QIHOlSIKyCtP8JxIpTWKw2zSrUxQzcoI1zMXva8.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "cc599aeed384ca544668d187f87c0bde261800ae2879fcafc417a0cc80ac73b4",
-                      "size_bytes":  0
+                      "size_bytes":  30700
                   },
                   {
                       "path":  "docs/references/sysml/images/OQhzg8w9WyuOjEeBRgMhDNkCbunfvO_qel4rUj44ojOESJwI3dwpP-t10wAoOeAJeG9QUpDoMFHBfnz0-wgNRg_GjFy-sDi3d2s4o_Gw8cx5jRbHsH7d3I447cCdxaIRjlN7I1JUyS9REpe1KvNS5fj46EkfBgvEiFrzfD.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "24332e10677e0d6570265ab42ab62c0a94102c31be68f9b65114afd1e99a7cb5",
-                      "size_bytes":  0
+                      "size_bytes":  119490
                   },
                   {
                       "path":  "docs/references/sysml/images/R7wevs7FV8k3231uFsxdwgl6vQN00OgNvCyH96UVrk4gZklnS1SwapIuZDzPQks0GxgW8EqmkENhJ6L2KAEbw66eT2SeK4tiqNX6gkXP-4aTN7a6oJMzxBGTlaUttHs2dve_un5hPkoyIHOieZ-E6fvkEXiYGmVs17HCwq.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "034d1f14862928cd99bd604d3ed5c029ecc5175139e40e87a569afeffce3f393",
-                      "size_bytes":  0
+                      "size_bytes":  164016
                   },
                   {
                       "path":  "docs/references/sysml/images/SRI7s9WmxizjFwBGo9Z9VZ6chR_o4vfhfqTFSVAsgFp0H8jOYaRLSvt-vE1dOEsT542ETWEX4XejAmOj1zmgkjGjBd7FP98szJZLuAOEMo939wLYFEyWxfUdUqa1zWeeEAbDsV4KUSgPz2Oedv2WALc2S7u_wa1F5V3rcs.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7af7c51c5a75cf80f68e9eb194af54c0addb7f58b3971941c8763079eb466c9f",
-                      "size_bytes":  0
+                      "size_bytes":  119797
                   },
                   {
                       "path":  "docs/references/sysml/images/SVPxuxt5iFPHtJpx1JdT79LmJluohd39P3z3xgeKfDAQv-3DFa7XHGOzl7MVJnU1BKgdao3sj9RMTON6s3yPupJGqgwcFumwwGji9lI-XWPkjZXBshoJ3yon70td2vDfbT4mESwqDKrka_MdOTUIs7GKy9JjwQdmbOd14y.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c2580543897a126fcc204698e10a0c98bac54b8003bf0ceccedc01cf98be1309",
-                      "size_bytes":  0
+                      "size_bytes":  20271
                   },
                   {
                       "path":  "docs/references/sysml/images/UR8xhpqOpg4XJO5S3UTsyRdo0kIGiydZKvn0Qyj32R6nv14N79xZTQjiAln5neEvo3KOjCcMcaSxv74rplfZBLMpKjn1vWIAN8nDqmpPSoquR6xPfqKxlJyWQFIj51pbu2VcjwyEA6U9ipt1oh0zqGK9BQ8oR8SWtP4std.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c19b297f82a39c16a66b6f2d03f5467d5cd9b2671720eb084974ed40fe69a158",
-                      "size_bytes":  0
+                      "size_bytes":  210351
                   },
                   {
                       "path":  "docs/references/sysml/images/UdF4rwP0mgz5efi4llV-GPWJqhp2I4r2YtBno-qhbXIYLG_pj60O2k1l2Gns921ai0_ZvchZNeCu5da7X0AA5EDAq4-oGGfDqa_gOJ-3A3UHwfPl5DnRUzxteJmwmXoY75yaBvAGtqr2OnrANLz_cmnl-RkVL-FBz0I6qu.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d3ff8c1e79e1ca225f44f4cdda4d842e4725b4ff5947675f120ae1df621c4f65",
-                      "size_bytes":  0
+                      "size_bytes":  51219
                   },
                   {
                       "path":  "docs/references/sysml/images/XZNCJXSoHAVNJg8-PFlNFDhBWmJsv6Svfon5hDf5HJF1McKQhVywlRwXN9OEaLEMYtXnzFLQf_-d_Q9ITmukODYZNKQl38UiI6372SDB7pUChp53R4PUOlfVShxPGlJBSUuQFH9ZaTILc_YU32kCCxJl5G6AvJZnwBrG__.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "b7c55d8110f14a5e15989be1aa842afe0d7bd91b0b1f6d57d0781188369c49d2",
-                      "size_bytes":  0
+                      "size_bytes":  42282
                   },
                   {
                       "path":  "docs/references/sysml/images/XlwGAlnIBxfOph5nfYgAFn5-by7lDhkcNvYx1U-qbbN7W1lUvtTXe6TOfulPqXiBKYIJrTTTsXDcBISFp2Suz05G6yp1qxFJ_57ltP0dMszGY8D5Krsq_BR-lVMnNU4UV0lqUqyaQ3NpbUMZJpC_UN39fsLIcnNj59UUUO.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7cf3ebdf30038a9177dc342c7f36fd4f021b217acaa115b1e2e616007ebaf633",
-                      "size_bytes":  0
+                      "size_bytes":  19319
                   },
                   {
                       "path":  "docs/references/sysml/images/Y2toOmD0HY2Mv7IzrDIShXO1WLTnvNVWifn6de1-pyBnNesVnO_Uh0ymntpUbMUMILz2Qb_TTkG6cTEMp4CjVgcBrcK6SS4ZKxD82NYu8JZo4uJNUc7VtpddjxRbGmo7tvIEvBgi3yhikSaxiQBrUcYHwjlN2X8E-KAIee.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "4751e1a08ec86035a99e7eb3aa43fd2b03809df000ff1d6542b6cc59ca4ded57",
-                      "size_bytes":  0
+                      "size_bytes":  17736
                   },
                   {
                       "path":  "docs/references/sysml/images/YkDlmHoc399MACbH3_C3MvLHftsxQPeA0SEKjsWZKxV5ri_UEYLKDWNve3m8Fth2sRyCPNMILvCZpdcveFYZfaov8Yqyd0Z_vkV6ByGjpedr2teYEaD66WoyndpY3kN2nQp2YvOBod1Nwu5d5rRQbtPx7xwVxMU-cEYF8X.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e7d39b9257d39e5fc8980dc10ce7a5ce94189be3451a39c610ec7c261f820178",
-                      "size_bytes":  0
+                      "size_bytes":  87580
                   },
                   {
                       "path":  "docs/references/sysml/images/Z0rpvfNyQ9Nu9SAxC05fkgnjwLV6XU_Obmj1AYS3W7BkcSzTLF26UdIi2n0eMIRd92yqtGqvQs5A809cqvoxsSLVabfIvNL5ayWCF7WmKKHxbPoLvGK27sIqyP6ksB0Z-JvQBb2lMf2gqXzzMGKr12e7Yy682VDACHXZYo.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "474c06d3a4d586d31fd3809a6566da0d03ec2de1eff195aaf205b45af2483956",
-                      "size_bytes":  0
+                      "size_bytes":  34915
                   },
                   {
                       "path":  "docs/references/sysml/images/_UO-rcemP6iEaivI6HffBNGAjxF9JjW2f-_oB9hfSeIFHCBGX_NBGBYcATXguiAl3pgdeoU9_WxRbBEhpTIAlLQuKhjDlvviIEtKIQ3hWE_uKy-XdyAqe7pNraNOXaWIAO1q4WzSAvZNwckgltAO3lcRc4Ek7abWOx8JxL.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fd99659696b7741bb982eaf086100b611c682171f0346ec9833d18159758a873",
-                      "size_bytes":  0
+                      "size_bytes":  231057
                   },
                   {
                       "path":  "docs/references/sysml/images/axhPvwHqE89Ax3d3GD3d_JJlKRXYH7wNbNA_PTOc9daOzcGJ06N1qLXMBs6FMrgrGVsveXybJUtr682mlRGuRsPd_fo4F7wf1rJk8sV8M9yb-6_RWqs4k59BZfyyNDIlYRjLulhlOGLRkjnxpe0kZLyA1ydiIAA3BwqaJf.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7605850d8e82400a85f39628514b331844769f891856a0172c9862e3b36f52c2",
-                      "size_bytes":  0
+                      "size_bytes":  47097
                   },
                   {
                       "path":  "docs/references/sysml/images/creBMcbxhGp1VbYf8Clnkg3ZiuS2SxsmOWD1cP4hrJg1-Qwif0L99VZSlnuQDxd7hhTfFlRIZWLotoWS0k9vd9jB5QFIIc1CbpoI17eAFNAgxyVUV2-DOh_j7bDKvATuWLsMD0Jas_Lgw6fsVQR-mkiOmHtVUH6RepZr_V.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "124f5dcf27a76032967fe791e80fcffb8e9e79c37a3a5eb1b4cc5a87458f5520",
-                      "size_bytes":  0
+                      "size_bytes":  585778
                   },
                   {
                       "path":  "docs/references/sysml/images/duN_vLYxxU3HD_IrRxH-Ys0VzYKJhwAYdyaO7jZzzse2OaToNqyO2tkaQlNPolYqJvc2g7M1EY3gpuu8RwId6bCU2ZI2jN6i3_4PvcLUcG0X1sZwguMeusslTnpK3bA0wE_MPWdXarW1joAMnjLzU3w_-GmyvZyKV0LD48.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6fa2ea9d553527a43904a14c60b978a98755daa3c29fcca6f42e0e08f7ff8828",
-                      "size_bytes":  0
+                      "size_bytes":  78902
                   },
                   {
                       "path":  "docs/references/sysml/images/dzCmFOA8zLxs-lxAawom7lc9uWpt124HMfs1Owf2mxUNxGLKS3_TffgE6AoK13YVg5EjHp96wD6Dp297bipRqmhylNRwMURBx7xuVFzlg-K7y_RWSsIHZP5X4b8orVc9fWttPXYH2vMeoH-TQ6pVCuSuybLv_EqpSaf9xP.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "af30aba0f44a7cdcbea9e8257b7cb4fc2a168082d4b468ebda93bb68eae355f4",
-                      "size_bytes":  0
+                      "size_bytes":  186484
                   },
                   {
                       "path":  "docs/references/sysml/images/hQbyp-vsAxmRJvdY_juOqvzFy0by2qHcwn1n8JJlOGPrkM_2xdU8izdBsyGFtzqqi0Iw8uNV5to-deoiWUFwmXzVa3ex5Cq6NkUs9ihet590kk_XFMGhGcSioRb3if5WTSSBcJt_9mRTCezDvK6qGG55Wr1kKHUoaJWc4u.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "98a39f4de7d47cbbc44b22f514ba4cbed6310347914a8acdac2546a96d32fb67",
-                      "size_bytes":  0
+                      "size_bytes":  70145
                   },
                   {
                       "path":  "docs/references/sysml/images/itv1et3C9EG2JaatlGrvrMba0lZM6Ch5xZgX28w6vA64ay4mLKeJfRGhTwvev6wSN7XPZILfYA-R03OMt4QYni4DYXa2ywenc3W7eC11dKjWVWVizuGznLBbEhmdaUrF3cKwBgNA-qJyd8Dei59M4HYI1s57G6Kx29gZLj.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "acaa8d4d0aa8fccaa2d9d561e7c64450b01a0f8eee662b8fb9e03bedad0a7a7b",
-                      "size_bytes":  0
+                      "size_bytes":  57423
                   },
                   {
                       "path":  "docs/references/sysml/images/kNW8dUmZWUEmb-un6XEs9BQu-lDhBu4TRNYyLIymhet4hpYqoDlaLV5aIF-Rr5y3-lfiXdnNZ20xIcmecidChBLxjPtg30JUnoFc6aQauszZ7--d6IX7gbG8cc-_W4gzcuM9SyQXAyQ6NfUuUPu3aWwrK46OAjA70oEOd3.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "05bea59d491d1bc4f3228d6f0066d6a20bb6962cac14ac8fe8f8cbe32db139da",
-                      "size_bytes":  0
+                      "size_bytes":  45997
                   },
                   {
                       "path":  "docs/references/sysml/images/lyNvlwbW70Lo0ZPTSB9AR2xp4_XHca5SUeaTUSquB0QSi1T9PVk91YMhYd268e3Qhv5_wAT0zgT29N_wF_L8WTvNEAmOWFD9o7iedonBHazzX9378cnfhYtQRPFqY8O55-e72dkgv0jguODjc6jVs5nf_QQ9CcPUlaEVyw.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "13ba24916f94cc24a56626c7dca1350ac2535262946d7061675b5dcedcc40dee",
-                      "size_bytes":  0
+                      "size_bytes":  148175
                   },
                   {
                       "path":  "docs/references/sysml/images/mrVbY8xNMTN-hRPG-H7PjTLRHRXqTAuG6HYeeW9MQy5hs2DdvwmH8g1VVVNMPlG-sqyYOALQUKEdsR1AiAOnxwTRnCGLlfCj1_vf0ivsTcZMi_NtjgqAn3-oCcy6XTYjZrgrbtBdrTnBFT_Hq7tezdCKjBlfiRX_fc-gbt.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "38dae194e385fe44b98a563203283075881d07f7c016684e5644e5a1cefd6b6b",
-                      "size_bytes":  0
+                      "size_bytes":  85563
                   },
                   {
                       "path":  "docs/references/sysml/images/nHSsvX2lUm_LCt9QfcP-8EwGQWvISeXpb2IsjsrAkvXOsenY0sYeZXUhlil3Opua2tS_ISX2ruXe0M-tWuGfUdie9FEFaJyxuswhbloHXFudbOEmgoLISKoOU_PuPZpgbtckWmzBTZgse9wdV5gwSe-mvsnk3H4G7mRHLi.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c56d27f44027b8a3ee5b0d62e75a13c1f53be257d2e5a32e145543a78fa83bd7",
-                      "size_bytes":  0
+                      "size_bytes":  35599
                   },
                   {
                       "path":  "docs/references/sysml/images/nwG9F-_TRbbhEok-8UFzlkCr4R2BYUaYev12eAbbuciZIhplFDXCLXJuEhyiePZpywSIWbqnFlKHh1q6_YjCnrm5tq5hzJbmAU5GDIYZE_yC8GRar6izSIJcEJeVOlJocwTHf16i0k5dPc75npLaN8XWRNMn2re8Q281Ge.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "5f961af8905610a69fd52f59dcfbe9f7c867c926b411fda4e0756464894d27c6",
-                      "size_bytes":  0
+                      "size_bytes":  105826
                   },
                   {
                       "path":  "docs/references/sysml/images/og3llRo0iKo1Mo2O9H459U3S2SrUlXi67dVTefL9UIWPGNT8z0CBVN2_0tic9Jt2-60LoiYuflwge0KQJkkhyVNjm3LNdwApTNPtl7w1oiFHhpeT2j2ZR1V2zZTeLIFkvdihvsSME58DnMdcYeaSj1jFtigZ3iMwkgyApj.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3d43112a04ccc28db5caddefffe3ecc5135f14c517cd6196181d9e774bc8489f",
-                      "size_bytes":  0
+                      "size_bytes":  89056
                   },
                   {
                       "path":  "docs/references/sysml/images/r82JRwqakIqiRUA671njDFfXXr-9fJThUgCAruUIZqUxnLNxa9QCyDjnVExGTfWpMeJTuCSYO-5CeiwNWmJBAmd4I4Lfna7FOKnGFwbJgsrf58_Jrx4YFS6iEkKQJNZX61gcCIT-nrccbJZ7ZDMPidpmJ8FCY36AldNF57.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "56ad3d3d5e48c1b2a6ad09c58c45885a1792352ae8e62170bf0cfc6a20232317",
-                      "size_bytes":  0
+                      "size_bytes":  200281
                   },
                   {
                       "path":  "docs/references/sysml/images/tljpStbacugui4DdU-ssNwEMm3juxROe4ur4XRgGKrrKANRVnJpHms5u9swBe1jcG5OR66kLar27gKQ9fU5jT7JPqyGzVI42pz0ZtB6TxB-3xYPXEKoTIPih0OSZSE8ozl7gQJaib3IymUFsmBoNGzF14Fjr9lKXjkeP1M.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f3536d9f0cc34f5be62d08590b5d13ac10117490cbe74f9229ee7459293270cf",
-                      "size_bytes":  0
+                      "size_bytes":  33527
                   },
                   {
                       "path":  "docs/references/sysml/images/uYVVloQ7gd-MqC9QtpqVI_ccKHkK2ZS49RfSFGGGxeRMD2NHHhYX4JqCAhKJDGwTZk1wlUhpH1xRHc3-H1OGMIGAMqJcA51jWDgPz2R032l702rrE3X64dUpqoeTcKs8_sCUbVcfuAXCZLNmFlTcCwAsLcL6w1rdTPaN6y.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9827f4b00f8023e29603c8458d2e4903ab085f1609a865fbbef1631210eb4897",
-                      "size_bytes":  0
+                      "size_bytes":  47356
                   },
                   {
                       "path":  "docs/references/sysml/images/uaHsHLTvMfH6VcPria1VcZbGgi1j9f-zZLmLXgnqy9o5E81pVAUSry0oRKuReJZoknuQ1RQbDfuEzaH0Bvwth95HWHFCDO1y0B2nhbcrmk2ivieZ4brPJq98wKX713SYQ-7DU7s9QtSpN86stYS-PC5BT45Z_EDxWNXLeb.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "1866eebba95d258aa207687cd444ae8b449cc06999d31dc91663121405f9b03f",
-                      "size_bytes":  0
+                      "size_bytes":  99362
                   },
                   {
                       "path":  "docs/references/sysml/images/wPLm0ii85tB60VWtgbqtubLn4GF6LMX4cNkq4DGtOaADTxSOs2TMuRg8tl8oOC0p4EGH8W7b1CXbvwtc1KOV0aB1BEP8vZAPCAwBn73lZSUz18BHyMdJ6GWWB2J7n7fog-zOH4UGGW_EqkbIEWoLk2kOn-Ps_CKwarkVqQ.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "579c2adffa72138dbd1908f417640dd64fd9765d6200bc83ea4db5035495771c",
-                      "size_bytes":  0
+                      "size_bytes":  85855
                   },
                   {
                       "path":  "docs/references/sysml/images/xbBsTr2VfcBhVMg2qfzxPfgEoP1jexQdj-GUKBdqcvKRPogR0o5RpqwA5Gar5S1O2Bg3FNSdQIZll9pqNGAqH99L_af2xJ12p3SxTCTFM40cwyvdNzkmF4c4_7tqhLrQDsRk8NHFQTBDDNhvYk993hFt6NWjWpP_aZ7yZt.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "19059c653ddb7d759d74ef3a8a269ca3f2ac2e1c611ff72ed6e1e44699ffb2c4",
-                      "size_bytes":  0
+                      "size_bytes":  107992
                   },
                   {
                       "path":  "docs/references/sysml/images/z0bSywCjDnGhhJSXya49qZcZEeVcinmsAAHZDkg2Kg1A355aSLneLBWHxLfp4OoN1FjwAj6z6RVd3xAl12QCX4iXVjHZOcpQgCu0vJHsHn2RC5LHr8lm8Qe8bJ8s0zynfOREar3hFwoRJ08gDb_P28tgQb_np0jvZonfO0.jpg",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c7768b6f90572b60ea64eb64211359c4b66d5af04b681fd84ee3c26f7c0018a5",
-                      "size_bytes":  0
+                      "size_bytes":  100896
                   },
                   {
                       "path":  "docs/references/sysml/sysml-modeling-guideline.md",
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "529cfcbe40eb03d547f07ed66b35ed94492224e10db47fe9b07649c0b6668628",
-                      "size_bytes":  0
+                      "size_bytes":  79901
                   }
               ]
 }
