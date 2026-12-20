@@ -118,7 +118,7 @@ foreach ($line in $treeLines) {
 
     $match = [regex]::Match(
         $line,
-        '^(?<mode>\d{6}) (?<type>\w+) (?<sha>(?:[0-9a-f]{40}|[0-9a-f]{64})) +(?<size>-|[0-9]+)`t(?<path>.+)$'
+        '^(?<mode>\d{6}) (?<type>\w+) (?<sha>(?:[0-9a-f]{40}|[0-9a-f]{64})) +(?<size>-|[0-9]+)\t(?<path>.+)$'
     )
 
     if (-not $match.Success) {
