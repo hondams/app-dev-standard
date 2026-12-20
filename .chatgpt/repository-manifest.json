@@ -3,23 +3,23 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "62fd0a7800dee8b5a04eae44aeb1bf41d44c59683473d97808f9240e4fede16f",
-    "source_tree_sha":  "528fbf0a809e70556ddfccf343e4e46c230733e7ee85bddefcc5dea29fa1a9e4",
-    "generated_at_utc":  "2026-12-20T14:15:19.7752632Z",
-    "file_count":  128,
+    "source_commit_sha":  "ba9bd50df46d68183ad03998fbd42f4ae2531f9957f9f26bf2490305ef0621f9",
+    "source_tree_sha":  "bea14e49b5795257c3d43226dbfad16ff9de352df6c9ba1be95f649c7448c95d",
+    "generated_at_utc":  "2026-12-20T14:25:31.7248561Z",
+    "file_count":  130,
     "files":  [
                   {
                       "path":  ".chatgpt/chatgpt-project-instructions.md",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "e401d7c22ba54522cd6464dc1311f150e4151e10c009e4055b0b5b603b84f5ac",
+                      "blob_sha":  "cfa38f39b0008d19308a656c7102b13d9aa13a863c4eb7c2579e8de824275f98",
                       "size_bytes":  0
                   },
                   {
                       "path":  ".chatgpt/project-instructions.md",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "b8a5aae97a771c5cccba176cd1235ac08ef3e39cf14d1a1774fc9be2951d339a",
+                      "blob_sha":  "97a50ed165d03297221f9867cf6e3fa75bc0ab7aa6ad41d4adab25744d9db211",
                       "size_bytes":  0
                   },
                   {
@@ -62,6 +62,20 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "086de915ff057b83f658308f1e0b642411d36645b01e3e4b6b4e286670ed576f",
+                      "size_bytes":  0
+                  },
+                  {
+                      "path":  "bin/generate-repository-manifest.bat",
+                      "mode":  "100644",
+                      "object_type":  "blob",
+                      "blob_sha":  "63b0bb6501431b2f9573d3b50cc4570f5d39caf147d77acfd3559dc1c36240f2",
+                      "size_bytes":  0
+                  },
+                  {
+                      "path":  "bin/generate-repository-manifest.ps1",
+                      "mode":  "100644",
+                      "object_type":  "blob",
+                      "blob_sha":  "9b1af706520dc67ef391a0d153120b725699ca0b94d53b40fb269969d3c790e6",
                       "size_bytes":  0
                   },
                   {
