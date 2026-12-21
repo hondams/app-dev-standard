@@ -3,10 +3,10 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "321e245d3aa675e9b64e3462e54169ebe045cd3ad9da1890945fe27c1443e881",
-    "source_tree_sha":  "3a9dc48ca83795e3618e0079a31c2da7356f5c0d0455dbd4f2fdf00cd7d085a3",
-    "generated_at_utc":  "2026-12-21T01:52:01.8415470Z",
-    "file_count":  130,
+    "source_commit_sha":  "25bf45bf19e39fad876d6db48d1d43acabec4dedbc0df327eff9b8f191100398",
+    "source_tree_sha":  "d46d2e2ca35e55f33e83400baee4ff67f75cbba3835ee3f83cbb7999635a507c",
+    "generated_at_utc":  "2026-12-21T14:30:05.9002250Z",
+    "file_count":  131,
     "files":  [
                   {
                       "path":  ".chatgpt/chatgpt-project-instructions.md",
@@ -21,6 +21,13 @@
                       "object_type":  "blob",
                       "blob_sha":  "a8a45a546177fde39c86b7fa024f78ac1efd272d0463a77ad6cc160b9c939d89",
                       "size_bytes":  33765
+                  },
+                  {
+                      "path":  ".chatgpt/repair-patch-instructions.md",
+                      "mode":  "100644",
+                      "object_type":  "blob",
+                      "blob_sha":  "525de847eb62a14da73516cee7d5b937d8ed5159dd2f2a6ae3af4aa36d9b6da6",
+                      "size_bytes":  567
                   },
                   {
                       "path":  ".gitattributes",
@@ -54,15 +61,15 @@
                       "path":  "bin/apply-chatgpt-patches.bat",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "cdb2f21c1997ac45f7672a92fa51de2e05c724619dc03e92a7eb3be757d364c7",
-                      "size_bytes":  1192
+                      "blob_sha":  "954380834638acd12cea7deba959729ffa33c4432b8e85b2ee5338c9a2f6736c",
+                      "size_bytes":  2586
                   },
                   {
                       "path":  "bin/apply-chatgpt-patches.ps1",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "086de915ff057b83f658308f1e0b642411d36645b01e3e4b6b4e286670ed576f",
-                      "size_bytes":  10647
+                      "blob_sha":  "27b11ca484bc27936036c7d77d913b8c849aa9b53a16cbf5c67664005c1a5073",
+                      "size_bytes":  17859
                   },
                   {
                       "path":  "bin/generate-repository-manifest.bat",
