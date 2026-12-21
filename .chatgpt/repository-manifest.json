@@ -3,24 +3,24 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "2d3c491225bddbfed1ab8d6161ef90803e68a9570dbbf3cbce6397cf19c4354a",
-    "source_tree_sha":  "21b4dd73aa8324b9268f0906c16937371f158619a14a5ce9e8b19c3a1aa8cbc4",
-    "generated_at_utc":  "2026-12-21T00:28:22.5524833Z",
+    "source_commit_sha":  "321e245d3aa675e9b64e3462e54169ebe045cd3ad9da1890945fe27c1443e881",
+    "source_tree_sha":  "3a9dc48ca83795e3618e0079a31c2da7356f5c0d0455dbd4f2fdf00cd7d085a3",
+    "generated_at_utc":  "2026-12-21T01:52:01.8415470Z",
     "file_count":  130,
     "files":  [
                   {
                       "path":  ".chatgpt/chatgpt-project-instructions.md",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "428f1aed06ac86cd917a17642c68bfcb9087e512515582420c8c46b5953c6fcb",
-                      "size_bytes":  5235
+                      "blob_sha":  "6dbfbb8abb58ad918e37ace0c5ebd049caa10ece161f6dba326c9ab36db4f1e1",
+                      "size_bytes":  5381
                   },
                   {
                       "path":  ".chatgpt/project-instructions.md",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "b4b3012d6f608032c2e823d4c952b15dffdddccad3f44770ec7bc80a7a5b87aa",
-                      "size_bytes":  31222
+                      "blob_sha":  "a8a45a546177fde39c86b7fa024f78ac1efd272d0463a77ad6cc160b9c939d89",
+                      "size_bytes":  33765
                   },
                   {
                       "path":  ".gitattributes",
