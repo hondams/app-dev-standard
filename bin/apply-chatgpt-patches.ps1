@@ -6,6 +6,9 @@
 # Patch:
 #   .chatgpt/patches/update.patch
 #
+# Failure report:
+#   .chatgpt/patches/apply-failure-report.txt
+#
 # Encoding:
 #   UTF-8 without BOM
 #
@@ -20,7 +23,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 # ------------------------------------------------------------
-# Paths
+# Paths and diagnostic state
 # ------------------------------------------------------------
 
 $RepoRoot = [System.IO.Path]::GetFullPath(
@@ -29,8 +32,23 @@ $RepoRoot = [System.IO.Path]::GetFullPath(
 
 $PatchDir = Join-Path $RepoRoot '.chatgpt\patches'
 $PatchPath = Join-Path $PatchDir 'update.patch'
+$ReportPath = Join-Path $PatchDir 'apply-failure-report.txt'
 
 $Utf8NoBom = [System.Text.UTF8Encoding]::new($false, $true)
+
+$Stage = 'Initialization'
+$ApplyStarted = $false
+$ApplyCompleted = $false
+
+$OriginalPatchBytes = $null
+$OriginalPatchBase64 = $null
+$OriginalPatchText = $null
+
+$LastGitCommand = ''
+$LastGitOutput = @()
+$LastGitExitCode = $null
+
+$GitLog = [System.Collections.Generic.List[string]]::new()
 
 # ------------------------------------------------------------
 # Output
@@ -66,15 +84,66 @@ function Invoke-Git {
         [string[]]$Arguments
     )
 
-    $output = & git -C $RepoRoot @Arguments 2>&1
+    $command = 'git ' + ($Arguments -join ' ')
+    $script:LastGitCommand = $command
+
+    $output = @(
+        & git -C $RepoRoot @Arguments 2>&1 |
+        ForEach-Object { [string]$_ }
+    )
+
     $exitCode = $LASTEXITCODE
+
+    $script:LastGitOutput = $output
+    $script:LastGitExitCode = $exitCode
+
+    $entry = @(
+        "COMMAND: $command"
+        "EXIT CODE: $exitCode"
+        "OUTPUT:"
+        $output
+    ) -join "`r`n"
+
+    $script:GitLog.Add($entry)
 
     foreach ($line in $output) {
         Write-Host $line
     }
 
     if ($exitCode -ne 0) {
-        throw "Git command failed: git $($Arguments -join ' ')"
+        throw "Git command failed: $command (exit code: $exitCode)"
+    }
+
+    return $output
+}
+
+# ------------------------------------------------------------
+# Capture original patch before normalization
+# ------------------------------------------------------------
+
+function Capture-OriginalPatch {
+
+    $script:Stage = 'Capture original patch'
+
+    if (-not (Test-Path -LiteralPath $PatchPath -PathType Leaf)) {
+        return
+    }
+
+    $script:OriginalPatchBytes = [System.IO.File]::ReadAllBytes(
+        $PatchPath
+    )
+
+    $script:OriginalPatchBase64 = [Convert]::ToBase64String(
+        $script:OriginalPatchBytes
+    )
+
+    try {
+        $script:OriginalPatchText = [System.Text.Encoding]::UTF8.GetString(
+            $script:OriginalPatchBytes
+        )
+    }
+    catch {
+        $script:OriginalPatchText = '[Unable to decode original patch as UTF-8]'
     }
 }
 
@@ -90,7 +159,7 @@ function Test-GitClean {
     $exitCode = $LASTEXITCODE
 
     if ($exitCode -eq 1) {
-        throw 'Staged changes were found. Commit or resolve them first.'
+        throw 'Staged changes were found.'
     }
 
     if ($exitCode -ne 0) {
@@ -103,7 +172,7 @@ function Test-GitClean {
     $exitCode = $LASTEXITCODE
 
     if ($exitCode -eq 1) {
-        throw 'Uncommitted tracked changes were found. Commit or resolve them first.'
+        throw 'Uncommitted tracked changes were found.'
     }
 
     if ($exitCode -ne 0) {
@@ -112,14 +181,17 @@ function Test-GitClean {
 
     Write-Check 'Checking unresolved merge entries...'
 
-    $unmerged = & git -C $RepoRoot ls-files --unmerged 2>&1
+    $unmerged = @(
+        & git -C $RepoRoot ls-files --unmerged 2>&1
+    )
+
     $exitCode = $LASTEXITCODE
 
     if ($exitCode -ne 0) {
         throw 'Failed to inspect unresolved merge entries.'
     }
 
-    if (@($unmerged).Count -gt 0) {
+    if ($unmerged.Count -gt 0) {
         throw 'Unmerged Git index entries were found.'
     }
 
@@ -131,6 +203,8 @@ function Test-GitClean {
 # ------------------------------------------------------------
 
 function Normalize-PatchFile {
+
+    $script:Stage = 'Normalize patch'
 
     Write-Check 'Reading patch bytes...'
 
@@ -145,6 +219,7 @@ function Normalize-PatchFile {
     $decoder = $Utf8NoBom
 
     # Detect UTF-32 before UTF-16.
+
     if (
         $bytes.Length -ge 4 -and
         (
@@ -166,6 +241,7 @@ function Normalize-PatchFile {
     }
 
     # UTF-8 BOM
+
     if (
         $bytes.Length -ge 3 -and
         $bytes[0] -eq 0xEF -and
@@ -176,7 +252,8 @@ function Normalize-PatchFile {
         $offset = 3
     }
 
-    # UTF-16 LE BOM
+    # UTF-16 LE
+
     elseif (
         $bytes.Length -ge 2 -and
         $bytes[0] -eq 0xFF -and
@@ -184,12 +261,14 @@ function Normalize-PatchFile {
     ) {
         $encodingName = 'UTF-16 LE'
         $offset = 2
+
         $decoder = [System.Text.UnicodeEncoding]::new(
             $false, $false, $true
         )
     }
 
-    # UTF-16 BE BOM
+    # UTF-16 BE
+
     elseif (
         $bytes.Length -ge 2 -and
         $bytes[0] -eq 0xFE -and
@@ -197,6 +276,7 @@ function Normalize-PatchFile {
     ) {
         $encodingName = 'UTF-16 BE'
         $offset = 2
+
         $decoder = [System.Text.UnicodeEncoding]::new(
             $true, $false, $true
         )
@@ -204,7 +284,6 @@ function Normalize-PatchFile {
 
     Write-Info "Detected encoding: $encodingName"
 
-    # Decode strictly.
     try {
         $content = $decoder.GetString(
             $bytes,
@@ -216,16 +295,15 @@ function Normalize-PatchFile {
         throw "Invalid text encoding: $($_.Exception.Message)"
     }
 
-    # Reject NUL characters.
     if ($content.IndexOf([char]0) -ge 0) {
         throw 'NUL characters were found in the patch.'
     }
 
-    # Normalize CRLF and CR to LF.
     $content = $content.Replace("`r`n", "`n")
     $content = $content.Replace("`r", "`n")
 
-    # Remove a single enclosing Markdown code fence.
+    # Remove one enclosing Markdown code fence.
+
     $fencePattern = '\A```(?:diff)?\n([\s\S]*?)\n```\n?\z'
 
     $fenceMatch = [regex]::Match(
@@ -238,7 +316,6 @@ function Normalize-PatchFile {
         Write-Info 'Removed enclosing Markdown code fences.'
     }
 
-    # Require a Git diff header.
     if (-not $content.StartsWith(
         'diff --git ',
         [System.StringComparison]::Ordinal
@@ -250,20 +327,16 @@ function Normalize-PatchFile {
         throw 'Invalid Git diff file header.'
     }
 
-    # Ensure the final line ends with LF.
     if (-not $content.EndsWith("`n")) {
         $content += "`n"
     }
 
-    # Encode as UTF-8 without BOM.
     $normalizedBytes = $Utf8NoBom.GetBytes($content)
 
     $originalBase64 = [Convert]::ToBase64String($bytes)
     $normalizedBase64 = [Convert]::ToBase64String($normalizedBytes)
 
-    $changed = $originalBase64 -ne $normalizedBase64
-
-    if ($changed) {
+    if ($originalBase64 -ne $normalizedBase64) {
 
         $tempPath = Join-Path $PatchDir (
             'update.patch.' +
@@ -289,10 +362,172 @@ function Normalize-PatchFile {
         Write-Info 'Patch encoding and line endings normalized.'
     }
     else {
-        Write-Info 'Patch encoding and line endings are already normalized.'
+        Write-Info 'Patch is already normalized.'
     }
 
     Write-Info 'Final format: UTF-8 without BOM / LF'
+}
+
+# ------------------------------------------------------------
+# Diagnostic collection
+# ------------------------------------------------------------
+
+function Get-DiagnosticCommand {
+    param(
+        [string[]]$Arguments
+    )
+
+    try {
+        $output = @(
+            & git -C $RepoRoot @Arguments 2>&1 |
+            ForEach-Object { [string]$_ }
+        )
+
+        $code = $LASTEXITCODE
+
+        return @(
+            "COMMAND: git $($Arguments -join ' ')"
+            "EXIT CODE: $code"
+            $output
+        ) -join "`r`n"
+    }
+    catch {
+        return "Diagnostic command failed: $($_.Exception.Message)"
+    }
+}
+
+function Write-FailureReport {
+    param(
+        [System.Management.Automation.ErrorRecord]$ErrorRecord
+    )
+
+    $script:Stage = 'Create failure report'
+
+    $lines = [System.Collections.Generic.List[string]]::new()
+
+    $lines.Add('CHATGPT PATCH APPLICATION FAILURE REPORT')
+    $lines.Add('============================================================')
+    $lines.Add('')
+    $lines.Add("Report generated local: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss.fff zzz')")
+    $lines.Add("Report generated UTC: $([DateTime]::UtcNow.ToString('o'))")
+    $lines.Add('')
+    $lines.Add('--- FAILURE ---')
+    $lines.Add("Stage: $Stage")
+    $lines.Add("Error: $($ErrorRecord.Exception.Message)")
+    $lines.Add("Error type: $($ErrorRecord.Exception.GetType().FullName)")
+    $lines.Add("Fully qualified error: $($ErrorRecord.FullyQualifiedErrorId)")
+    $lines.Add("Category: $($ErrorRecord.CategoryInfo)")
+    $lines.Add('')
+    $lines.Add('--- EXCEPTION DETAILS ---')
+    $lines.Add($ErrorRecord.ToString())
+    $lines.Add('')
+    $lines.Add('--- EXECUTION STATE ---')
+    $lines.Add("Apply started: $ApplyStarted")
+    $lines.Add("Apply completed: $ApplyCompleted")
+    $lines.Add("Last Git command: $LastGitCommand")
+    $lines.Add("Last Git exit code: $LastGitExitCode")
+    $lines.Add('')
+    $lines.Add('--- ENVIRONMENT ---')
+    $lines.Add("Computer: $env:COMPUTERNAME")
+    $lines.Add("User: $env:USERNAME")
+    $lines.Add("OS: $([Environment]::OSVersion.VersionString)")
+    $lines.Add("PowerShell: $($PSVersionTable.PSVersion)")
+    $lines.Add("PowerShell edition: $($PSVersionTable.PSEdition)")
+    $lines.Add("Process architecture: $([Environment]::Is64BitProcess)")
+    $lines.Add("Repo root: $RepoRoot")
+    $lines.Add("Patch path: $PatchPath")
+    $lines.Add("Report path: $ReportPath")
+    $lines.Add('')
+    $lines.Add('--- GIT ENVIRONMENT ---')
+    $lines.Add((Get-DiagnosticCommand @('--version')))
+    $lines.Add('')
+    $lines.Add('--- GIT REPOSITORY ---')
+    $lines.Add((Get-DiagnosticCommand @('rev-parse', '--show-toplevel')))
+    $lines.Add('')
+    $lines.Add((Get-DiagnosticCommand @('rev-parse', '--abbrev-ref', 'HEAD')))
+    $lines.Add('')
+    $lines.Add((Get-DiagnosticCommand @('rev-parse', 'HEAD')))
+    $lines.Add('')
+    $lines.Add((Get-DiagnosticCommand @('status', '--porcelain=v2', '--branch')))
+    $lines.Add('')
+    $lines.Add('--- GIT INDEX ---')
+    $lines.Add((Get-DiagnosticCommand @('diff', '--cached', '--stat')))
+    $lines.Add('')
+    $lines.Add('--- WORKING TREE DIFF ---')
+    $lines.Add((Get-DiagnosticCommand @('diff', '--stat')))
+    $lines.Add('')
+    $lines.Add('--- RECORDED GIT COMMANDS ---')
+
+    foreach ($entry in $GitLog) {
+        $lines.Add($entry)
+        $lines.Add('')
+    }
+
+    $lines.Add('--- PATCH FILE ---')
+
+    if (Test-Path -LiteralPath $PatchPath -PathType Leaf) {
+
+        $currentBytes = [System.IO.File]::ReadAllBytes($PatchPath)
+
+        $lines.Add("Current size bytes: $($currentBytes.Length)")
+        $lines.Add("Current SHA256: $([Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($currentBytes)))")
+        $lines.Add("Current file exists: True")
+    }
+    else {
+        $lines.Add('Current file exists: False')
+    }
+
+    if ($null -ne $OriginalPatchBytes) {
+
+        $sha = [System.Security.Cryptography.SHA256]::Create()
+
+        try {
+            $hash = [Convert]::ToHexString(
+                $sha.ComputeHash($OriginalPatchBytes)
+            )
+        }
+        finally {
+            $sha.Dispose()
+        }
+
+        $lines.Add('')
+        $lines.Add('Original patch size bytes: ' + $OriginalPatchBytes.Length)
+        $lines.Add("Original patch SHA256: $hash")
+        $lines.Add('')
+        $lines.Add('--- ORIGINAL PATCH BASE64 ---')
+        $lines.Add('The following Base64 contains the exact original patch bytes.')
+        $lines.Add($OriginalPatchBase64)
+        $lines.Add('')
+        $lines.Add('--- ORIGINAL PATCH TEXT ---')
+        $lines.Add($OriginalPatchText)
+    }
+    else {
+        $lines.Add('Original patch bytes were not captured.')
+    }
+
+    $lines.Add('')
+    $lines.Add('============================================================')
+    $lines.Add('END OF FAILURE REPORT')
+    $lines.Add('')
+    $lines.Add('SECURITY NOTICE:')
+    $lines.Add('This report may contain confidential source code or secrets.')
+    $lines.Add('Review it before sharing it with another person or service.')
+
+    try {
+        $reportText = $lines -join "`n"
+
+        [System.IO.File]::WriteAllText(
+            $ReportPath,
+            $reportText + "`n",
+            $Utf8NoBom
+        )
+
+        Write-Info "Diagnostic report saved: $ReportPath"
+    }
+    catch {
+        Write-ErrorMessage "Failed to write diagnostic report: $($_.Exception.Message)"
+        Write-ErrorMessage 'The original error is displayed separately.'
+    }
 }
 
 # ------------------------------------------------------------
@@ -304,15 +539,20 @@ try {
     Write-Info "Repository: $RepoRoot"
     Write-Info "Patch: $PatchPath"
 
-    # Check Git command.
+    $Stage = 'Check Git command'
+
     if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
         throw 'Git command was not found.'
     }
 
-    # Check repository.
+    $Stage = 'Check repository'
+
     Write-Check 'Checking Git repository...'
 
-    $rootOutput = & git -C $RepoRoot rev-parse --show-toplevel 2>&1
+    $rootOutput = @(
+        & git -C $RepoRoot rev-parse --show-toplevel 2>&1
+    )
+
     $exitCode = $LASTEXITCODE
 
     if ($exitCode -ne 0) {
@@ -331,12 +571,12 @@ try {
         throw 'Unexpected repository root.'
     }
 
-    # Check patch directory.
+    $Stage = 'Check patch directory'
+
     if (-not (Test-Path -LiteralPath $PatchDir -PathType Container)) {
         throw 'Patch directory does not exist.'
     }
 
-    # Use update.patch only.
     $otherPatches = @(
         Get-ChildItem -LiteralPath $PatchDir -File |
         Where-Object {
@@ -353,13 +593,16 @@ try {
         throw 'update.patch was not found.'
     }
 
-    # Require a clean tracked working tree and index.
+    Capture-OriginalPatch
+
+    $Stage = 'Check Git working tree and index'
+
     Test-GitClean
 
-    # Normalize patch.
     Normalize-PatchFile
 
-    # Git patch check.
+    $Stage = 'Check patch applicability'
+
     Write-Check 'Checking patch applicability...'
 
     Invoke-Git -Arguments @(
@@ -367,22 +610,24 @@ try {
         '--check',
         '--verbose',
         $PatchPath
-    )
+    ) | Out-Null
 
     Write-Info 'Git patch check passed.'
 
-    # Display summary.
+    $Stage = 'Display patch summary'
+
     Write-Check 'Patch summary...'
 
     Invoke-Git -Arguments @(
         'apply',
         '--stat',
         $PatchPath
-    )
+    ) | Out-Null
 
     Write-Host ''
 
-    # Confirm application.
+    $Stage = 'Request user approval'
+
     $answer = Read-Host 'Apply this patch? [Y/N]'
 
     if ($answer -notmatch '^(Y|YES)$') {
@@ -390,37 +635,46 @@ try {
         exit 0
     }
 
-    # Apply to working tree only.
+    $Stage = 'Apply patch'
+    $ApplyStarted = $true
+
     Write-Check 'Applying patch...'
 
     Invoke-Git -Arguments @(
         'apply',
         $PatchPath
-    )
+    ) | Out-Null
+
+    $ApplyCompleted = $true
 
     Write-Info 'Patch applied successfully.'
 
-    # Check whitespace errors.
+    $Stage = 'Check resulting diff'
+
     Write-Check 'Checking resulting diff...'
 
-    & git -C $RepoRoot diff --check
-    $exitCode = $LASTEXITCODE
+    try {
+        Invoke-Git -Arguments @(
+            'diff',
+            '--check'
+        ) | Out-Null
 
-    if ($exitCode -ne 0) {
-        Write-Warn 'Whitespace errors were found. Review git diff --check.'
-    }
-    else {
         Write-Info 'Whitespace check passed.'
     }
+    catch {
+        Write-Warn 'Whitespace check failed. Review the diagnostic output.'
+        throw
+    }
 
-    # Display final status.
+    $Stage = 'Display final Git status'
+
     Write-Host ''
     Write-Check 'Git status...'
 
     Invoke-Git -Arguments @(
         'status',
         '--short'
-    )
+    ) | Out-Null
 
     Write-Host ''
     Write-Check 'Git diff summary...'
@@ -428,7 +682,7 @@ try {
     Invoke-Git -Arguments @(
         'diff',
         '--stat'
-    )
+    ) | Out-Null
 
     Write-Host ''
     Write-Info 'Patch processing completed.'
@@ -438,14 +692,22 @@ try {
 }
 catch {
 
+    $originalError = $_
+
     Write-Host ''
-    Write-ErrorMessage $_.Exception.Message
+    Write-ErrorMessage $originalError.Exception.Message
 
     Write-Host ''
     Write-Host 'Patch application stopped.'
-    Write-Host 'Inspect the working tree with:'
-    Write-Host '  git status'
-    Write-Host '  git diff'
+
+    Write-FailureReport -ErrorRecord $originalError
+
+    Write-Host ''
+    Write-Host 'Diagnostic report:'
+    Write-Host "  $ReportPath"
+
+    Write-Host ''
+    Write-Host 'Provide the diagnostic report in the next ChatGPT chat.'
 
     exit 1
 }
