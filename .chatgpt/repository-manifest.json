@@ -3,9 +3,11 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "25bf45bf19e39fad876d6db48d1d43acabec4dedbc0df327eff9b8f191100398",
-    "source_tree_sha":  "d46d2e2ca35e55f33e83400baee4ff67f75cbba3835ee3f83cbb7999635a507c",
-    "generated_at_utc":  "2026-12-21T14:30:05.9002250Z",
+    "source_commit_sha":  "f3b4f3606a3081daca40f7df7715909bee8ae2bc977440658c2b473aeb803816",
+    "source_tree_sha":  "92d6e646de4793442cc3f41ff896d54f16577e693768af8f257633be5a7ff6e0",
+    "generated_at_utc":  "2026-12-21T15:31:46.2830793Z",
+    "git_object_hash_algorithm":  "SHA-256",
+    "content_hash_algorithm":  "SHA-256",
     "file_count":  131,
     "files":  [
                   {
@@ -13,6 +15,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6dbfbb8abb58ad918e37ace0c5ebd049caa10ece161f6dba326c9ab36db4f1e1",
+                      "content_sha256":  "f639d7202735fceb6314b1f8cdf9939b0ca705aa49daf7a7ea31b756dd1717cd",
                       "size_bytes":  5381
                   },
                   {
@@ -20,6 +23,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a8a45a546177fde39c86b7fa024f78ac1efd272d0463a77ad6cc160b9c939d89",
+                      "content_sha256":  "2b512be4af2d8f925fb37a0327db620c07ceefe655162bc64b0557e94d871411",
                       "size_bytes":  33765
                   },
                   {
@@ -27,6 +31,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "525de847eb62a14da73516cee7d5b937d8ed5159dd2f2a6ae3af4aa36d9b6da6",
+                      "content_sha256":  "388fa601bb4de8725e971a84cf078afabe951816ebcff2bd0efde49f051a5c28",
                       "size_bytes":  567
                   },
                   {
@@ -34,6 +39,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f316380d5188c5ae5ca7f0a2c4a6a37eda48b773586bdcc0758c152dfe41c7e1",
+                      "content_sha256":  "9f2668b48390a23073ee945f3fc04e5094d505b161e69826c5f334877a55ed87",
                       "size_bytes":  463
                   },
                   {
@@ -41,6 +47,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fd6f0865a1e016cdea162daea4f466a275acec43ed92a5f6b4b4078d4d242103",
+                      "content_sha256":  "500f43fc01f10401a1f0be65ac355e596fd3146261005144c96d91f5193fd76c",
                       "size_bytes":  4745
                   },
                   {
@@ -48,6 +55,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ed43975fbdc3084195eb94723b5f6df44eeeed1cdda7db0c7121edf5d84569ab",
+                      "content_sha256":  "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
                       "size_bytes":  11357
                   },
                   {
@@ -55,6 +63,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3cfaae3fc30042eaed80dc58fd4ae245546fcd52446b51b9c31a1d42f681c670",
+                      "content_sha256":  "d282777c600b3c04244d2683bd1d4ce4d1f81035749f0580d16410d24e570f6d",
                       "size_bytes":  18
                   },
                   {
@@ -62,6 +71,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "954380834638acd12cea7deba959729ffa33c4432b8e85b2ee5338c9a2f6736c",
+                      "content_sha256":  "60e08d0132ca2a52b0b1a082aac785afea4e1d0bfbb54a1ba16a7c3971294a0a",
                       "size_bytes":  2586
                   },
                   {
@@ -69,6 +79,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "27b11ca484bc27936036c7d77d913b8c849aa9b53a16cbf5c67664005c1a5073",
+                      "content_sha256":  "6f6be5582df442b11e0e5767024d07b4c052165dc985d4f966a66f4d86055a8f",
                       "size_bytes":  17859
                   },
                   {
@@ -76,6 +87,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "63b0bb6501431b2f9573d3b50cc4570f5d39caf147d77acfd3559dc1c36240f2",
+                      "content_sha256":  "f735f15e71fe4578aed7a584c4abbae389dd99920261aaa17b120805f120beb7",
                       "size_bytes":  407
                   },
                   {
@@ -83,6 +95,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "99cbe5d43c4ae5bafe7a24124574ae82f69720dcfd6459277052a8f3d422c0f7",
+                      "content_sha256":  "d277ff3ad7a973433ba3e0842682172d2b4e86f4f29b6e65cb73dd768d1e356a",
                       "size_bytes":  11008
                   },
                   {
@@ -90,6 +103,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ee2e6307b62d8531a12993f1d21bec61c7838fe7b8b82fcf55d4d53a50ab80a0",
+                      "content_sha256":  "cf0a4634cd42c9403f02e4dc05f1a505a03cdf81c0db8651ecba4ab74b934af0",
                       "size_bytes":  97889
                   },
                   {
@@ -97,6 +111,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "382f69334d82d2ca006b04b981090fd32a9105eee9ff200d9b2c6e48fb2c5592",
+                      "content_sha256":  "d5fbb666e2efcc1ebde7086ef8bb50b944cfb968e2ae7bca5a70ef0b8a4e7db1",
                       "size_bytes":  84009
                   },
                   {
@@ -104,6 +119,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3c252f8c0120d7b696d18593e70619f3d26f70f0f1c2e164234ec28bd8ef0571",
+                      "content_sha256":  "f002a6aeb81934b349adea3d14c529e51c6cdb1fcfffc1199869382b26757bf1",
                       "size_bytes":  69634
                   },
                   {
@@ -111,6 +127,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "5e37fb1b8154557416713866ba1ae8692c493618d7d25ae21d105cc3014b84d3",
+                      "content_sha256":  "127fe953342e6d14e9f21731259ba49b3af6e00807bdd847c48f4bd2ef65e4b1",
                       "size_bytes":  46155
                   },
                   {
@@ -118,6 +135,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e79fcbf4e315dc85df191aa1c465f9878a34c3fd9f03ba10ff92559e2d74a402",
+                      "content_sha256":  "9e46f972dd8413254804d81ec1f9c8b4ecb83c1ccf4026227935f09379edbaf4",
                       "size_bytes":  70618
                   },
                   {
@@ -125,6 +143,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0da2dfaf1a6a1e1c4770fbbd347e4fee13c993bef541886aa33ca416fa34ad43",
+                      "content_sha256":  "1635eb748dff0a8ec1ba3582780a8794e46fdce87dbf6b6cd63374fbbcb820b8",
                       "size_bytes":  49801
                   },
                   {
@@ -132,6 +151,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "aa2139e3c59e77e2e8c035fb83abc39b8eba9d665a15b8d9bfb83145ee3b56c7",
+                      "content_sha256":  "1dadf546f05a0759baca916fbd4e2dbfb6a29831f9feded6086956f1ccdc55e9",
                       "size_bytes":  78750
                   },
                   {
@@ -139,6 +159,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ef02fca097ede4ef26e2042fbb7811e84bcdb3ced9077939151582d1c24dfd86",
+                      "content_sha256":  "3e3408afe48b32436d6461cec09b1317c4f5f0b733767b00bfef6ec3dc37ee29",
                       "size_bytes":  70651
                   },
                   {
@@ -146,6 +167,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d409f50f514687bd9ec7d471731d58160d8ab6e9bc5a46e4b21e44450aeaa4f7",
+                      "content_sha256":  "42fb4708e015bb51f9379d281dd004c8332285b5ca258c2dabf5c16c1370f9c5",
                       "size_bytes":  104652
                   },
                   {
@@ -153,6 +175,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7da179fbf7226e3b9938bc3c90882369033753d306f27b99209c2f97354fa177",
+                      "content_sha256":  "c5be5a437cc56e217635c69ab6ee2d44ffab63ee903ac8ca567e8e2c42d7a779",
                       "size_bytes":  79383
                   },
                   {
@@ -160,6 +183,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a8b07ffca98961e86406a15f271566c2a25145e516bc10c7e5edfd6c0d19b52d",
+                      "content_sha256":  "2a0e9b192aac02d8e8b7bc0649e5ab4da3fee3dca6f516ca5a68113685693690",
                       "size_bytes":  69022
                   },
                   {
@@ -167,6 +191,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9d54114056b707cb56020289fbaa08b7e4a6b7cd6bc23969644ab7e3d43908e9",
+                      "content_sha256":  "b1424277c19cf5f1d8584318e00dcc2928314630285b2b32e3a23befeed17814",
                       "size_bytes":  75365
                   },
                   {
@@ -174,6 +199,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "06f8facda89a0c084a4ecda3b4680a160bd77f31b45df844bfe242ea7c382c85",
+                      "content_sha256":  "c1761591db60572d0fde14001cc78d0e8b8165f39edd957c71f42b7fe10313a4",
                       "size_bytes":  81993
                   },
                   {
@@ -181,6 +207,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "23a1094f6a57a3d440271926ec1c042c992a535579d089fa59a07468e123f394",
+                      "content_sha256":  "483d50fc22988c5d71b7ecaa29c3ad26bcd0c19186f4a277c16d98b507fa29ab",
                       "size_bytes":  35745
                   },
                   {
@@ -188,6 +215,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6f15c7aa395d92fd22e5a95b764826f05febccbbb611a16f82d7cd8dde889cde",
+                      "content_sha256":  "637ecb482f3d29ce261476a5ece9e57da7537aafe6dd620f556cd1d429b062d0",
                       "size_bytes":  71298
                   },
                   {
@@ -195,6 +223,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2faf5a390739bf1e7226109bec82a591f6ad7749c9afea5acadd9b5b91269d57",
+                      "content_sha256":  "e63bffc08c120873e602402e84842f1173f65a181c152ab75bbd673f5c032070",
                       "size_bytes":  39342
                   },
                   {
@@ -202,6 +231,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ed5d3bbbede6d5c6f8ece18e954044573bc7918cb3acc7299d15e9e0f3f4ef28",
+                      "content_sha256":  "5d90b2db16c56ccc5b890bcbd6c93e5c1bbf1a01c5ee074880d5222a66ebcfdd",
                       "size_bytes":  37822
                   },
                   {
@@ -209,6 +239,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6cc2109a897dd406fa3ebfdf8cc37497faa92044311ce630cf799dc30f650002",
+                      "content_sha256":  "77c905a87e5b71ff13b88f228bd4bd60e7720010d02eeb11172ec4629aad7dc5",
                       "size_bytes":  60097
                   },
                   {
@@ -216,6 +247,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "28c80bd0c8f20765f89a65f0c9fc7f849c5508273c24d66e9a2df033419446d3",
+                      "content_sha256":  "bd1798b5b53c2df550b3efb09e49b7063bcb4fd407edc650f23aeb13974ac09e",
                       "size_bytes":  61289
                   },
                   {
@@ -223,6 +255,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "43f1eb36faec42d2ccf512e4de81e4f9ed0b8bd09386401825356e68bc6480a2",
+                      "content_sha256":  "8d64523a5cbd20feff7105d3f8b2909828759aa790e5fcd30f7060e6dd5b027f",
                       "size_bytes":  74636
                   },
                   {
@@ -230,6 +263,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9aecdd5be822fe5a863c29a407f62dc6dfc529a941a1362961a33558d9084120",
+                      "content_sha256":  "fbaac1bd64bf57368d230366e80bc61c1f7201936bd5aad6152a7feda11a5be8",
                       "size_bytes":  58084
                   },
                   {
@@ -237,6 +271,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "8667b4a2f9ccfd3aa2aca9c24f875b783368f2fc661c261e648a3ab4c48c3625",
+                      "content_sha256":  "7b3bc9215df7eaa4c9f148345167c2575ccc43d47acfb74a36ee5e35f50001c9",
                       "size_bytes":  55052
                   },
                   {
@@ -244,6 +279,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "221c9c2eee1c12d37295a151cc1dbebec989a99c23393dccdcbec81bd433d35d",
+                      "content_sha256":  "74e22e8ddee495d46a02835ffc0fd6cbb4f906fb2053b00a7e305d12cc3e7cd5",
                       "size_bytes":  62095
                   },
                   {
@@ -251,6 +287,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "b7e98ab01d85f2cec6bc3e0871c2fa6c814c146a1de6f9cbfdc017c2664a5cea",
+                      "content_sha256":  "7c3ddac9ca95fd2f6b7cee48692eaffe2858166e9aeef2857269d36bf2b3fe51",
                       "size_bytes":  166964
                   },
                   {
@@ -258,6 +295,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "4e168036b80b0417d1b9ed791d015c8256dabf106f72d931d25966165a8b8448",
+                      "content_sha256":  "073ab8a67dab84f20ab560d014dbdb805a2a4809ba3c00e50e367be895bdbb15",
                       "size_bytes":  97401
                   },
                   {
@@ -265,6 +303,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7d7c1e8acf0f34ea659a723ae84ea7a77593082e4e8a73401cf88c971862eed7",
+                      "content_sha256":  "b7b3053a6edca5e10624b5d7f2cb43147bfd0275ba78a0c09882db11a91cfb86",
                       "size_bytes":  83552
                   },
                   {
@@ -272,6 +311,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e95dbcac9b538a3c0ac59c1c5546ebc68945920dfa5d6307cd01e53452d15b69",
+                      "content_sha256":  "f9333103b021c44231e88af46d9b26d8e930d7deae45e557375ddf6aa6433f9b",
                       "size_bytes":  30839
                   },
                   {
@@ -279,6 +319,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a28cd47cddf96f28cd198f5efbfc1002796059a69332c7ed651bfa045588b0fa",
+                      "content_sha256":  "e862d9e59e662874c5f29edaddedb8ff111fa66a9b83ac6603106814e5a28b5a",
                       "size_bytes":  260481
                   },
                   {
@@ -286,6 +327,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "416ae524ffc00cdf114082fe8413958d268d9abb54a0f8aa0f3ea0535ea818eb",
+                      "content_sha256":  "64952c945733bf6412beca061336714d5aaa7a6d6ec8a5f6efed68361acf0483",
                       "size_bytes":  59736
                   },
                   {
@@ -293,6 +335,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "729ca0c196bb875f2b0ea69c3a281d941a8f50a6d975a877ed2da38614b592d3",
+                      "content_sha256":  "59fcbc3769f153268720decfca0207014d6340cef5c2bda14d5dc7bb31c86bbe",
                       "size_bytes":  130593
                   },
                   {
@@ -300,6 +343,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2ea62caf7b06c44c42df794cec85acf26963462572a732646cc2372854017202",
+                      "content_sha256":  "aa45e25f9d429b642b9099e59389bfe52232e48f8a5b5c3680bd818877c03da1",
                       "size_bytes":  55527
                   },
                   {
@@ -307,6 +351,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a4ec785768c8adc893be88e89a02edd180fc5fa1dcf00e44a606b22d76ae80cb",
+                      "content_sha256":  "da81d1d1dc01333db15d637bc5ee5661e7f464fbff21f3064d35bf4606420e00",
                       "size_bytes":  72152
                   },
                   {
@@ -314,6 +359,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "ee5a92793049063702af885d633cb269678eb3a7444e39efa54d410fbc533e3a",
+                      "content_sha256":  "857a739f251d0b3fa89888e93a8c37ec1de0f75c69aebf3d6abf8da77d2f6e5e",
                       "size_bytes":  59046
                   },
                   {
@@ -321,6 +367,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "b269e6fcb9f9e82c2806989915551c558c1701b732fb3b1bf8451347fee97709",
+                      "content_sha256":  "e648906b06c09f2d1be68ad91c2e27fbb615e2eb1da610367e4e13443b6d021b",
                       "size_bytes":  66565
                   },
                   {
@@ -328,6 +375,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fe4c67589975400ee52cfdd39bf02c0e077558a8286b74a8106f8d10ae75e9f6",
+                      "content_sha256":  "2d8947fd6084e977b2bc9fdaa0b3427010cfb8ea1edf646d8c2bac90b9915eef",
                       "size_bytes":  70411
                   },
                   {
@@ -335,6 +383,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e9ade19d8ce303ec64e6be8131c7d705f0cd0365a513dbc20d21dbf14083aa6a",
+                      "content_sha256":  "23fa3baedb271209748167201558360a83321fa7e547ba701fcf55bb2c5bc598",
                       "size_bytes":  64365
                   },
                   {
@@ -342,6 +391,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "175ca6317c2fc02f8db3f8bb4951850dfed5ded1954eb3ca897066ead59c7870",
+                      "content_sha256":  "a6f037acc201402087e5a84721ee4a7b4e1742161c570dd7d7a42d2a1b1ab5c4",
                       "size_bytes":  14017
                   },
                   {
@@ -349,6 +399,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7c26746fb54cce2e87b1c2f10e6b9b83aecbecdce14ec70826a8449762235a02",
+                      "content_sha256":  "13f342cf8988f0ad1263302cd51e8ead856771e0cded3653f16b8ff564b63633",
                       "size_bytes":  26466
                   },
                   {
@@ -356,6 +407,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "50da283393424192c11b3c9d97571e0e5d78bce993a3a7d2eea55e0111e23340",
+                      "content_sha256":  "3e66cc46ad9207a455069b2dfbee7335487b4db5a91c43da49167fba3d536f2c",
                       "size_bytes":  280480
                   },
                   {
@@ -363,6 +415,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "cd054a24310b000fdbdf4c8ffe442b1115aa3ce88db5b8f0e98094e81ab991f3",
+                      "content_sha256":  "531d03595625b42507cae441b0701d81013a91b1fa687c4c06d9e3931e7ce5ba",
                       "size_bytes":  134599
                   },
                   {
@@ -370,6 +423,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "99dabd1ba90aa3984e572b7dc591713bbd342cdcf6edbf2b87cbe827ec3eb46f",
+                      "content_sha256":  "a572a6671de52d46fea2ce542c6edbc6e2a717294b4f6ec0f71898399a239114",
                       "size_bytes":  244095
                   },
                   {
@@ -377,6 +431,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "4738223ea0e84c55dbcac996b193e44fbdfed486b1dc7641469b03e5371ec141",
+                      "content_sha256":  "648bb143ed7b7c9faca0f2c922d1a99f6b3affc47ab616e6b3c0e8bf6c67cebf",
                       "size_bytes":  14262
                   },
                   {
@@ -384,6 +439,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6687063cfe8229c15fe90e06324292aecab947c5b3449da068777a30fd5c6969",
+                      "content_sha256":  "4983334806d087edf29c3973d4832f66245efcd1048b806c23583a1035a32a4c",
                       "size_bytes":  94728
                   },
                   {
@@ -391,6 +447,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2cb3f27fd0a8fa9d11bcc480dc7e7e921e9ce388fcb2502aba0f0a6773855973",
+                      "content_sha256":  "6c1cd7cb6a720018d0adfe445c9bb18f77f423ffebc691a96c592a9403627492",
                       "size_bytes":  121508
                   },
                   {
@@ -398,6 +455,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2cb3f27fd0a8fa9d11bcc480dc7e7e921e9ce388fcb2502aba0f0a6773855973",
+                      "content_sha256":  "6c1cd7cb6a720018d0adfe445c9bb18f77f423ffebc691a96c592a9403627492",
                       "size_bytes":  121508
                   },
                   {
@@ -405,6 +463,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "04f5e63009889ed702b9506a06e79a00345d558fe5f9ad0bbbacce6949d199fc",
+                      "content_sha256":  "cde19f447c3f9f7ef3143317b093211dd6a6a47c490574fb5c55f931a713589d",
                       "size_bytes":  215326
                   },
                   {
@@ -412,6 +471,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "bb137ee33418c97738638be10b338cf3ef7330770a6dad744da0b1c078230954",
+                      "content_sha256":  "ffa77428d05ef40d47cf1715df4d897c4eb5306af15249b4adccac69255b6592",
                       "size_bytes":  34112
                   },
                   {
@@ -419,6 +479,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "000e6a40e6529221838b455409c4ef7ff88fc43799a75e4a668f7ad9b7bb8d46",
+                      "content_sha256":  "604c791083b1cfc90ff777d486abf7a93db98e9ab5c5e8789bae6db44124706b",
                       "size_bytes":  97415
                   },
                   {
@@ -426,6 +487,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "06775182b69d47dc217fa68bfe0c6e447ef772fe1d00e8638c5c2206109e4569",
+                      "content_sha256":  "7d38436b6f6d09133357b192c60aa57ec5df684107fd540a90ccdcb97049e90b",
                       "size_bytes":  29765
                   },
                   {
@@ -433,6 +495,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c6377fc8eecbcdfcb9423679a22e271dec8a6c46b0ce998eb3f79dc091675859",
+                      "content_sha256":  "3373ffbde7686d652009061673ead1743bba106b705675ccf29b8df38f3839b0",
                       "size_bytes":  65320
                   },
                   {
@@ -440,6 +503,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "2d653f4366ffd272be854c4708da99f87a16b2618759ba3d68067ec43b343179",
+                      "content_sha256":  "acd14a72ab0d4a00c014b92f6dee5bda2fe960c6642cacd2c165a4c5df6da899",
                       "size_bytes":  132736
                   },
                   {
@@ -447,6 +511,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "aac243329cc4da906ca9f508e0d49d894e1cf255c93cd9eb7230058c89985a0e",
+                      "content_sha256":  "cf6d246d5fd95198375eb1b841815e5ca46df399717d34c002dea138719e6675",
                       "size_bytes":  268616
                   },
                   {
@@ -454,6 +519,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "283226d77c01a7c6761694d1c3e1b6e697e2f2c16030eb425ce3a87611c36311",
+                      "content_sha256":  "2aead66b011920fa32f14636fb0badea8b3eac8e9f1604fe5fd25bfae46d8488",
                       "size_bytes":  30403
                   },
                   {
@@ -461,6 +527,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a6b48d1341d2556ce162efe2174a65c6ee77c0d299cd609d59ecc5a5fceda2f2",
+                      "content_sha256":  "4a625a64738e692178ae0a0f7921cec7ba812d352faebded55c3cea62d5b77ee",
                       "size_bytes":  81200
                   },
                   {
@@ -468,6 +535,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0649f493fe52a262c2778efde3fe6779bdd2788b003451a293980b3ea3ccf82e",
+                      "content_sha256":  "faac54696a6d13253e200a16f19917a1a2cd1e302f51e7bc02bcf617a65c9f31",
                       "size_bytes":  46824
                   },
                   {
@@ -475,6 +543,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6166bee1ef59014aa88d93bce73cbcfeaedf7f6f8be74e70676527c3500cc852",
+                      "content_sha256":  "fc166138afec2183705aedb2206f4997a3909fb12613ce95e917b382180e38e8",
                       "size_bytes":  42646
                   },
                   {
@@ -482,6 +551,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9e613b355b69bf48fd324c862f9b2e43cc17b831336afbc7c52f8b876fcd335f",
+                      "content_sha256":  "7285464c4c1eeaa8d63c1d3dcef23ae7fe102947eed7d3d345d49ab09f82df31",
                       "size_bytes":  44944
                   },
                   {
@@ -489,6 +559,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0afba1098c88f645a18f2b4ed391dc631fbf85fd1a03362b9b88dc17e1b1e81e",
+                      "content_sha256":  "7d846bc526462c4e688291fd3aacaaf2217f7b73e113277765d39b3c68faa164",
                       "size_bytes":  47719
                   },
                   {
@@ -496,6 +567,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f96f3780656e5b631efcc60bd2bcf43a2c971abc69608622f832991cf97d9336",
+                      "content_sha256":  "e39ad8d5710eae96ebb0f3c622a1f29d4771151354124babf21247a7a407634d",
                       "size_bytes":  87301
                   },
                   {
@@ -503,6 +575,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6f6be6209c2f49e20c681e5f7b7daf1170117721458823f146ae6373c7f35562",
+                      "content_sha256":  "98ca77a6bbc9ee47e5361508543ee2c0e5d80ac6dc16d7897dafa991bb3e8fbb",
                       "size_bytes":  108362
                   },
                   {
@@ -510,6 +583,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7b10ca0b52ed3dee8f7a9c09db2968b2d45021092b528607055965afad6513c1",
+                      "content_sha256":  "eff94a23f711dbcc69ff1542d55ebd55a25a6e24265c43971d4a5e9632383a1f",
                       "size_bytes":  72825
                   },
                   {
@@ -517,6 +591,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d0b284c75c88d0fc27231050613aebc3e8a16be55dd291b5c53186eca08574bf",
+                      "content_sha256":  "cc841ab561150d534e6560fe995000cad7407b723e01820d794c5e6f2367dde5",
                       "size_bytes":  217757
                   },
                   {
@@ -524,6 +599,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "67f4af97cf4cf43fe613316552a413058dc9047d8ee1ac4944bcb934a9c95bc1",
+                      "content_sha256":  "d768ed9e9f3f37e8d801877b754d5520eb93ee1ba1efc30a621de6f355ad75e4",
                       "size_bytes":  82119
                   },
                   {
@@ -531,6 +607,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7231bd92a46ebc6dd63f373033c2c24d4a220f0b9e782545697d3e1360b1c0e1",
+                      "content_sha256":  "4b2346b1695f63d0462fc7462ddb59914028732b86d46a9150640e697b696fa7",
                       "size_bytes":  79510
                   },
                   {
@@ -538,6 +615,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f1dd88ae77ea6383bf660c4c83d71778c8ca6f4f6faea49ce9e2dde935ca7e25",
+                      "content_sha256":  "e71bb452f82ef9cec984808763e436e743f1c04f216dbd2a9dd59482db7ccbe5",
                       "size_bytes":  69188
                   },
                   {
@@ -545,6 +623,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "071a53674500e25fd9abafdd5f6ca464cc52b60e11e0d343f7c479e2603380d1",
+                      "content_sha256":  "4722002af81f034599728bc84c9b37e866898cdda70fcb1b5c070dc648a68ffd",
                       "size_bytes":  57141
                   },
                   {
@@ -552,6 +631,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fc3480878f3f805f22f8975ddea67bee3513559b6157fc14b6c019b46de7f6ca",
+                      "content_sha256":  "4d61d752e7130d0b1456710f5a2e7f1e908b3aae092a795c4de9092e3d677558",
                       "size_bytes":  2016
                   },
                   {
@@ -559,6 +639,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "60328ced4d0818b3f5710271c16106297a1fb170dae7b7d5d4edf125ee6bab4a",
+                      "content_sha256":  "3d39f7648fa622b037ecff0eabe19418b98fd755baa5978b19b7b8089d7aa282",
                       "size_bytes":  20293
                   },
                   {
@@ -566,6 +647,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "936fc3173224fd6c30f08dd12cb48313f048bc874ad7350c614a3c4e440eb4fa",
+                      "content_sha256":  "48436b02360750ac234bb5a187717b6eb10a98f493f8268e1f6cb2d643be2a46",
                       "size_bytes":  3893
                   },
                   {
@@ -573,6 +655,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "aa7b96908b105f2cad3889b00e5305a6ca610b13dc04fca8a51c898e6bb2f3e0",
+                      "content_sha256":  "ea8f9eedbe5b9971b1eafc48474b935dfd35e537ec47bd1f2900dc6f66c8e1bd",
                       "size_bytes":  46768
                   },
                   {
@@ -580,6 +663,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "0c7d6a0c3000c9acd794a0e88d46e964977a55588c33adb39929d585c0a6315f",
+                      "content_sha256":  "3aa0a247fcc5701e61d82f57e7f39abce3921dfa9c1fbdea10c87acaedd7097c",
                       "size_bytes":  60932
                   },
                   {
@@ -587,6 +671,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3e902cb03a59b147654930bd20f72da459181e2ef36ae6707eba08ab47f37434",
+                      "content_sha256":  "7ee66757bee819104bc2250d33f3a2418e0993afb090cecc488d8735ea3e2953",
                       "size_bytes":  47225
                   },
                   {
@@ -594,6 +679,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3b582bed79dd7121b9690f769f7c11990a73fcb734768399535d499effaa4b43",
+                      "content_sha256":  "019a82202fa55ee8a7a422169040b2627ed0676e568906680345069edac3f8ed",
                       "size_bytes":  198849
                   },
                   {
@@ -601,6 +687,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "15cdacfde775c82952c584427d6172d595239ed1cc3eddfa55b585ddd538473b",
+                      "content_sha256":  "853be21ec5d96f775a400de207184a4ef67827bcdf6257ccdfb7c6ca9e8a19aa",
                       "size_bytes":  116952
                   },
                   {
@@ -608,6 +695,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a4951902f5bdf8b289b3cedc9cea5c4d301ebafaee09a1b0e1996eceb5ab1875",
+                      "content_sha256":  "e9a574266388e73606fed33d7f3f27fe7cb1a37ba04e8cc1fea389de9cd64086",
                       "size_bytes":  168218
                   },
                   {
@@ -615,6 +703,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7151b9ef8067c63a738fc404a92dfff5849180be3f287d301bc935aa443e362d",
+                      "content_sha256":  "72fcdcdbb23eda5397649a8bb9ad01cced24d1b649daaca47e7eff851e036384",
                       "size_bytes":  69851
                   },
                   {
@@ -622,6 +711,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "73acc2a61e9bd940af52e676af028e14b57ad82070d5251bcfb96346a9d873be",
+                      "content_sha256":  "6506e10c7b99901da1e4ef4a76e93ca74ea950950da3405e1f675b39abebef1b",
                       "size_bytes":  55887
                   },
                   {
@@ -629,6 +719,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "66ed26655388933022202a9eb23aa61c9552d8654873d3f1511a07e155295512",
+                      "content_sha256":  "d70d3418b8d4d1ff8feeb6bb4942341c7f4f84a6df9ff35fd8165a88a199ddcc",
                       "size_bytes":  99927
                   },
                   {
@@ -636,6 +727,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d736115caa1f02b0b018b85d20bee1e21e1ac044597ed76216dea18699d3b9d7",
+                      "content_sha256":  "dd70ddcff27ce6e5671dde3689fd71ff8b869f9e6d1b0779b16bf35157cf33fa",
                       "size_bytes":  74506
                   },
                   {
@@ -643,6 +735,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "35fe846333bf1e3c6c0ade16e4c35ac8da53518ca8eef152a8f31ae6e34d71ff",
+                      "content_sha256":  "eff7664a63cabd37f077beba7190c06d75cb7cdd911d6b2c7ef5e4900d549a29",
                       "size_bytes":  24308
                   },
                   {
@@ -650,6 +743,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "622ea3c6ed55d322f04ceb6a2f75fd5e35f936afb52522446da4c6cfb86d221b",
+                      "content_sha256":  "fd31ce70d94bccf4002d6a2f41fbb174bd19bbb3757d40c5f0e59a03b52c3b38",
                       "size_bytes":  69677
                   },
                   {
@@ -657,6 +751,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "60e84795d6c3f47abfd3458d4ee4e3a45de556316a608ee98994bdf53021b040",
+                      "content_sha256":  "28ec674360931885d18e97a7c17356583ad2094d0c871302f878d459abfe0b22",
                       "size_bytes":  57734
                   },
                   {
@@ -664,6 +759,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "889a1ae66b9acead8c5090752421ae37ebdb1d5e927f51dae80d472c881aca61",
+                      "content_sha256":  "c95f9095d24d63f8c38b13b5307b9fc4f21fcf7c871331ee1c42cc2c91136efa",
                       "size_bytes":  35238
                   },
                   {
@@ -671,6 +767,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3fccf07662b4ecd7b31b9b9055351ee5583a776d11e4f0a689a865e14ac7642c",
+                      "content_sha256":  "01c684c662f5e89f86b6400a15ed71c006c5e156ebebafda7e6c5bf0ba69903c",
                       "size_bytes":  54096
                   },
                   {
@@ -678,6 +775,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "8a530b0899a19baf68f3980a5edd915a60dad0b472be8f7d574eb252272e5394",
+                      "content_sha256":  "15943d39aff232fa5ac588ab85ec0d97fc65a40f30ce32470ad9fa9a02951008",
                       "size_bytes":  113795
                   },
                   {
@@ -685,6 +783,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "bb5c0991b0cf3869e1e10481baf1ab01cdf5988368901df6a09eab194391930a",
+                      "content_sha256":  "65ebb5ec364c312c18a853e2d5ffec12b41b121b2e3bb9c9c79a186864679335",
                       "size_bytes":  237291
                   },
                   {
@@ -692,6 +791,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "a9b392b4c99cbd10db127c8f8aa0c96864a7c2fc49dc7a937f23aaa5a6656d5c",
+                      "content_sha256":  "f6fdcf8de1327ea756e980ae5c90a6ac67f0d60ed7064c3f36cc9db636fa4976",
                       "size_bytes":  72269
                   },
                   {
@@ -699,6 +799,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "cc599aeed384ca544668d187f87c0bde261800ae2879fcafc417a0cc80ac73b4",
+                      "content_sha256":  "f44d71fe833af86da07edb707b21461a27c9a52272b434bab80a76791fc78896",
                       "size_bytes":  30700
                   },
                   {
@@ -706,6 +807,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "24332e10677e0d6570265ab42ab62c0a94102c31be68f9b65114afd1e99a7cb5",
+                      "content_sha256":  "753a183727bae6591540fac13674c19fa5e33cd8f83a919adc0874826fddfbd5",
                       "size_bytes":  119490
                   },
                   {
@@ -713,6 +815,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "034d1f14862928cd99bd604d3ed5c029ecc5175139e40e87a569afeffce3f393",
+                      "content_sha256":  "b08fe914d7fcaa0f9ce2e4f84cc65281200e8f2cca588fde4787993e0b36fc19",
                       "size_bytes":  164016
                   },
                   {
@@ -720,6 +823,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7af7c51c5a75cf80f68e9eb194af54c0addb7f58b3971941c8763079eb466c9f",
+                      "content_sha256":  "9cec4c0ae853f04934fa26b6ac913605502db017769a93afa8f7407cdd862fb1",
                       "size_bytes":  119797
                   },
                   {
@@ -727,6 +831,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c2580543897a126fcc204698e10a0c98bac54b8003bf0ceccedc01cf98be1309",
+                      "content_sha256":  "2c81c669f952170116094be3d6b63d8ff016da47600e4048028bfb2ece943468",
                       "size_bytes":  20271
                   },
                   {
@@ -734,6 +839,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c19b297f82a39c16a66b6f2d03f5467d5cd9b2671720eb084974ed40fe69a158",
+                      "content_sha256":  "7253214ddbdb5115c45c2d0934595e65c45cb5a8c01ec8b836b8ebb2fc9d5de7",
                       "size_bytes":  210351
                   },
                   {
@@ -741,6 +847,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "d3ff8c1e79e1ca225f44f4cdda4d842e4725b4ff5947675f120ae1df621c4f65",
+                      "content_sha256":  "25cf2161474e10b8c2d49ef6f0ce275c10782ec1f66fe655b86e1eabdf1ab82b",
                       "size_bytes":  51219
                   },
                   {
@@ -748,6 +855,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "b7c55d8110f14a5e15989be1aa842afe0d7bd91b0b1f6d57d0781188369c49d2",
+                      "content_sha256":  "f65923f927e79f2905af4e0c121473f675d82da9bf5f29325c84c1c51ee13c46",
                       "size_bytes":  42282
                   },
                   {
@@ -755,6 +863,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7cf3ebdf30038a9177dc342c7f36fd4f021b217acaa115b1e2e616007ebaf633",
+                      "content_sha256":  "944f9ea5f7b525ffd48216d2d4b3bb783cef9be5aa7adeee6e5da10ed6fb24f9",
                       "size_bytes":  19319
                   },
                   {
@@ -762,6 +871,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "4751e1a08ec86035a99e7eb3aa43fd2b03809df000ff1d6542b6cc59ca4ded57",
+                      "content_sha256":  "4a534c9efff4caeecd2e49527b956f4e573f44a99fea7c6acbe7b988d44c1e99",
                       "size_bytes":  17736
                   },
                   {
@@ -769,6 +879,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "e7d39b9257d39e5fc8980dc10ce7a5ce94189be3451a39c610ec7c261f820178",
+                      "content_sha256":  "6110ba3d8146a6a3c5e0246b911f7ff64810466999d680d40b30c025a2238a26",
                       "size_bytes":  87580
                   },
                   {
@@ -776,6 +887,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "474c06d3a4d586d31fd3809a6566da0d03ec2de1eff195aaf205b45af2483956",
+                      "content_sha256":  "db7f36bf1e7802928c451f0475bfa3956b928e2a7cd6649daf42027b064f389a",
                       "size_bytes":  34915
                   },
                   {
@@ -783,6 +895,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "fd99659696b7741bb982eaf086100b611c682171f0346ec9833d18159758a873",
+                      "content_sha256":  "bb49cc617714286348eab504e103b259fbd7f8d93f7123d146b78b4c07b00762",
                       "size_bytes":  231057
                   },
                   {
@@ -790,6 +903,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "7605850d8e82400a85f39628514b331844769f891856a0172c9862e3b36f52c2",
+                      "content_sha256":  "6f380ce79346519ae137501b4f9c5fc8fc1c164b40324e46bb1b03caafef3459",
                       "size_bytes":  47097
                   },
                   {
@@ -797,6 +911,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "124f5dcf27a76032967fe791e80fcffb8e9e79c37a3a5eb1b4cc5a87458f5520",
+                      "content_sha256":  "82521a2f59635cd1ea569b76501fa76208fa353a10c9b82fd603cd35ff5f84c3",
                       "size_bytes":  585778
                   },
                   {
@@ -804,6 +919,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "6fa2ea9d553527a43904a14c60b978a98755daa3c29fcca6f42e0e08f7ff8828",
+                      "content_sha256":  "eed613badee14316f04b32138183866c4654bec8e33b1c375bcc27cfca04d5cf",
                       "size_bytes":  78902
                   },
                   {
@@ -811,6 +927,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "af30aba0f44a7cdcbea9e8257b7cb4fc2a168082d4b468ebda93bb68eae355f4",
+                      "content_sha256":  "7cc76a0f0b486b591f1e7a9d731c66a556b3b20960a89b8f1944bcab52356251",
                       "size_bytes":  186484
                   },
                   {
@@ -818,6 +935,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "98a39f4de7d47cbbc44b22f514ba4cbed6310347914a8acdac2546a96d32fb67",
+                      "content_sha256":  "3bb24fdfb8954d1a68f1297c825c8964745ac7e464256a5846cbb1afb722d0ef",
                       "size_bytes":  70145
                   },
                   {
@@ -825,6 +943,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "acaa8d4d0aa8fccaa2d9d561e7c64450b01a0f8eee662b8fb9e03bedad0a7a7b",
+                      "content_sha256":  "10d4ab42f2aab4c66b79bc017b56e6667f86f9216e770bc5206e003f4d9b843e",
                       "size_bytes":  57423
                   },
                   {
@@ -832,6 +951,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "05bea59d491d1bc4f3228d6f0066d6a20bb6962cac14ac8fe8f8cbe32db139da",
+                      "content_sha256":  "9ca21ea838a886b405b050fed90c5342a418c6fc63154d3fa0eb04e5c6c3e605",
                       "size_bytes":  45997
                   },
                   {
@@ -839,6 +959,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "13ba24916f94cc24a56626c7dca1350ac2535262946d7061675b5dcedcc40dee",
+                      "content_sha256":  "f7e583cf173f13d141c7a914331f4d8016379054f29c66e63ce8e71031af6ca1",
                       "size_bytes":  148175
                   },
                   {
@@ -846,6 +967,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "38dae194e385fe44b98a563203283075881d07f7c016684e5644e5a1cefd6b6b",
+                      "content_sha256":  "0960ace242864f0cd6c819dc59955aa3ead6fbfb50c08e1efbe58e070e4b9b88",
                       "size_bytes":  85563
                   },
                   {
@@ -853,6 +975,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c56d27f44027b8a3ee5b0d62e75a13c1f53be257d2e5a32e145543a78fa83bd7",
+                      "content_sha256":  "f4d3f949317d8759aecf4d810d255c75283fbb94e01363aff4506b535403ba60",
                       "size_bytes":  35599
                   },
                   {
@@ -860,6 +983,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "5f961af8905610a69fd52f59dcfbe9f7c867c926b411fda4e0756464894d27c6",
+                      "content_sha256":  "cc7343c90c882f13232c01b3e77eef1d8096efceaa510f166c37db745f7bc79d",
                       "size_bytes":  105826
                   },
                   {
@@ -867,6 +991,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "3d43112a04ccc28db5caddefffe3ecc5135f14c517cd6196181d9e774bc8489f",
+                      "content_sha256":  "ed946b14b2b68b2459b1b89ae1575299537c4c840c7f9dffe41b43c7dc41bce4",
                       "size_bytes":  89056
                   },
                   {
@@ -874,6 +999,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "56ad3d3d5e48c1b2a6ad09c58c45885a1792352ae8e62170bf0cfc6a20232317",
+                      "content_sha256":  "e676a5a9ec95f31d805c3a741fe1535a090ad50a7e6d9cfc3243adb7781c722a",
                       "size_bytes":  200281
                   },
                   {
@@ -881,6 +1007,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "f3536d9f0cc34f5be62d08590b5d13ac10117490cbe74f9229ee7459293270cf",
+                      "content_sha256":  "d1210347a3e06ded5442d677b0bad722680e249b5d0bd9132c20070cf90da1c1",
                       "size_bytes":  33527
                   },
                   {
@@ -888,6 +1015,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "9827f4b00f8023e29603c8458d2e4903ab085f1609a865fbbef1631210eb4897",
+                      "content_sha256":  "e94f45436a9ad6b0a0ef774cc8a082f2607ec188b7917ba5bfc272ee4a5f29bb",
                       "size_bytes":  47356
                   },
                   {
@@ -895,6 +1023,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "1866eebba95d258aa207687cd444ae8b449cc06999d31dc91663121405f9b03f",
+                      "content_sha256":  "74869a8aa78b277609a51a90fc9cfc6542dc50d816ae9e6e5b7ffd169c75608a",
                       "size_bytes":  99362
                   },
                   {
@@ -902,6 +1031,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "579c2adffa72138dbd1908f417640dd64fd9765d6200bc83ea4db5035495771c",
+                      "content_sha256":  "9871d436c8e63546c367cc97b6d043b0cf4198fa0ec87e2706ef92b02685a523",
                       "size_bytes":  85855
                   },
                   {
@@ -909,6 +1039,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "19059c653ddb7d759d74ef3a8a269ca3f2ac2e1c611ff72ed6e1e44699ffb2c4",
+                      "content_sha256":  "25300e21cf9e5557606f5eff38a722ccedf16bb7c64453a64db2271e4382fa9a",
                       "size_bytes":  107992
                   },
                   {
@@ -916,6 +1047,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "c7768b6f90572b60ea64eb64211359c4b66d5af04b681fd84ee3c26f7c0018a5",
+                      "content_sha256":  "2d49bf4192c58b6174fb6f74d6f6b7f61e95d9dad786e7b0c874a139c3fbfbda",
                       "size_bytes":  100896
                   },
                   {
@@ -923,6 +1055,7 @@
                       "mode":  "100644",
                       "object_type":  "blob",
                       "blob_sha":  "529cfcbe40eb03d547f07ed66b35ed94492224e10db47fe9b07649c0b6668628",
+                      "content_sha256":  "5aa69cb5b01911f91104d58fd6be92be2dfae2cd2f8c2eb0aad2a4f2b02587f8",
                       "size_bytes":  79901
                   }
               ]
