@@ -3,9 +3,9 @@
     "repository":  "app-dev-standard",
     "remote_url":  "https://github.com/hondams/app-dev-standard.git",
     "source_branch":  "main",
-    "source_commit_sha":  "f3b4f3606a3081daca40f7df7715909bee8ae2bc977440658c2b473aeb803816",
-    "source_tree_sha":  "92d6e646de4793442cc3f41ff896d54f16577e693768af8f257633be5a7ff6e0",
-    "generated_at_utc":  "2026-12-21T15:31:46.2830793Z",
+    "source_commit_sha":  "d9c1012bcaae60589cbda60461ec1311a12f3db3a9071b56a710f6898729c483",
+    "source_tree_sha":  "c5da29898f2c98b1082d33abfde25feb3258d9f116bcbf7f825b05c434b2bf8b",
+    "generated_at_utc":  "2026-12-21T15:32:35.2549419Z",
     "git_object_hash_algorithm":  "SHA-256",
     "content_hash_algorithm":  "SHA-256",
     "file_count":  131,
@@ -86,17 +86,17 @@
                       "path":  "bin/generate-repository-manifest.bat",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "63b0bb6501431b2f9573d3b50cc4570f5d39caf147d77acfd3559dc1c36240f2",
-                      "content_sha256":  "f735f15e71fe4578aed7a584c4abbae389dd99920261aaa17b120805f120beb7",
-                      "size_bytes":  407
+                      "blob_sha":  "4a20006673fca3564adbe9eea1c23ffdb13087c7f792924403a101f445d11206",
+                      "content_sha256":  "0bbecf8f54b947f8bb36412b5ec55ced17173e06d2da3909ae33a46ec40bfabc",
+                      "size_bytes":  460
                   },
                   {
                       "path":  "bin/generate-repository-manifest.ps1",
                       "mode":  "100644",
                       "object_type":  "blob",
-                      "blob_sha":  "99cbe5d43c4ae5bafe7a24124574ae82f69720dcfd6459277052a8f3d422c0f7",
-                      "content_sha256":  "d277ff3ad7a973433ba3e0842682172d2b4e86f4f29b6e65cb73dd768d1e356a",
-                      "size_bytes":  11008
+                      "blob_sha":  "e504f90ecabdda39d029ee03df6c32c4dfb51c87c13e933dc4e78380b128e3a2",
+                      "content_sha256":  "a7af5c52789f25cc6b5535e3832c7bbd6f09cf8d06bc72bda36628fa68d28fcf",
+                      "size_bytes":  15991
                   },
                   {
                       "path":  "docs/references/ai-agent-and-parallel-dev-standard/ai-agent-and-parallel-development-standard.md",
