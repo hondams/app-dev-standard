@@ -1,0 +1,74 @@
+# ドキュメント案内
+
+このディレクトリでは、ソフトウェア開発標準、開発プロセス、成果物、AIエージェント開発、および関連する国際規格・技術資料を管理します。
+
+## 推奨する構成
+
+今後は、[docs の構成ガイド](13-references/research/app-dev-standard/docs-structure.md)の「最もおすすめする docs フォルダ構成」に沿って、文書の目的ごとに以下の領域を整備します。必要な文書・フォルダから段階的に作成し、まだ存在しない領域を作成済みとして扱わないでください。
+
+| ディレクトリ | 管理する情報 |
+| --- | --- |
+| `00-governance/` | プロジェクト統治、開発原則、各種標準、変更・文書・品質管理 |
+| `01-product/` | 製品ビジョン、ステークホルダー、要求、ユースケース、業務ルール、受入条件 |
+| `02-architecture/` | システム構造、各種アーキテクチャ、設計原則、アーキテクチャ判断（ADR） |
+| `03-design/` | モジュール、コンポーネント、API、DB、UI/UXなどの技術設計 |
+| `04-specifications/` | API、DB、データモデル、インターフェース、設定、イベント、プロトコルの仕様 |
+| `05-development/` | 開発環境、セットアップ・ビルド・コーディング手順、Git・レビュー規約 |
+| `06-quality/` | 品質基準、テスト戦略・計画・ケース、品質ゲート、検証結果 |
+| `07-release/` | リリース戦略・計画、デプロイ、移行、ロールバック、リリースノート |
+| `08-operations/` | 運用手順、Runbook、監視、障害対応、バックアップ、保守 |
+| `09-project-management/` | ロードマップ、マイルストーン、スケジュール、リスク、依存関係、報告 |
+| `10-ai-development/` | AI開発方針、エージェント統制・協調、コンテキスト、委譲、検証・評価 |
+| `11-guides/` | チュートリアル、How-to、解説、トラブルシューティング |
+| `12-work/` | エピック・機能単位の仕様、計画、調査、提案、タスク、レビュー |
+| `13-references/` | 外部規格、技術資料、調査資料、用語集 |
+| `archive/` | 廃止・置換済みの資料 |
+
+これらは個別の開発プロジェクトで利用する推奨構成です。すべての領域を最初から作る必要はありません。正式な仕様の正本を一か所に定め、提案・作業中の資料や参考資料と混同しないようにしてください。AIツールが自動で読み込む指示・設定ファイルは、`docs/` 内の説明文書とは分け、各ツールが認識する場所に配置します。
+
+## 現在の資料
+
+現在このリポジトリの `docs/` で整備されているのは、主に `13-references/research/` 以下の調査・参照資料です。上記の他の領域は、今後それぞれの文書が必要になった時点で作成します。
+
+### アプリケーション開発標準に関する調査資料
+
+- [開発フェーズ](13-references/research/app-dev-standard/0.app-dev-phases.md)
+- [開発ライフサイクル標準](13-references/research/app-dev-standard/1.application-development-lifecycle-standard.md)
+- [開発プロセス・マスター](13-references/research/app-dev-standard/2.1.application-development-process-master.md)
+- [開発プロセス・カタログ](13-references/research/app-dev-standard/2.application-development-process-catalog.md)
+- [開発成果物カタログ](13-references/research/app-dev-standard/3.development-artifact-catalog.md)
+- [開発ガバナンス標準](13-references/research/app-dev-standard/4.development-governance-standard.md)
+- [フェーズゲートと完了条件](13-references/research/app-dev-standard/5.phase-gate-and-definition-of-done-standard.md)
+- [エンジニアリング標準](13-references/research/app-dev-standard/6.engineering-standards.md)
+- [ソフトウェア開発標準カタログ](13-references/research/app-dev-standard/software-development-standards-catalog.md)
+- [docs の構成ガイド](13-references/research/app-dev-standard/docs-structure.md)
+
+### AIエージェント・AI開発
+
+- [AIエージェントと並列開発の標準](13-references/research/ai-agent-and-parallel-dev-standard/ai-agent-and-parallel-development-standard.md)
+- [AIエージェントオーケストレーターのアーキテクチャ標準](13-references/research/ai-agent-and-parallel-dev-standard/ai-agent-orchestrator-architecture-standard.md)
+- [AIエージェントオーケストレーター](13-references/research/ai-agent-and-parallel-dev-standard/ai-agent-orchestrator.md)
+- [AI開発カスタマイズ標準](13-references/research/ai-dev/ai-development-customization-standard.md)
+
+### 国際規格・モデリング・プロンプト
+
+- [ISO/IEC/IEEE 12207 実装ガイドライン](13-references/research/iso-iec-ieee-12207/iso-iec-ieee-12207-implementation-guideline.md)
+- [ISO/IEC/IEEE 12207 情報要素ガイドライン](13-references/research/iso-iec-ieee-12207/iso-iec-ieee-12207-information-element-guideline.md)
+- [ISO/IEC/IEEE 15289 実践ガイドライン](13-references/research/iso-iec-ieee-15289/iso-iec-ieee-15289-practical-guideline.md)
+- [ISO/IEC/IEEE 26514 実践ガイドライン](13-references/research/iso-iec-ieee-26514/iso-iec-ieee-26514-practical-guideline.md)
+- [ISO/IEC/IEEE 29148 実装ガイドライン](13-references/research/iso-iec-ieee-29148/iso-iec-ieee-29148-implementation-guideline.md)
+- [ISO/IEC/IEEE 29148 要求エンジニアリングガイドライン](13-references/research/iso-iec-ieee-29148/iso-iec-ieee-29148-requirements-engineering-guideline.md)
+- [ISO/IEC/IEEE 29148 要求モデル](13-references/research/iso-iec-ieee-29148/iso-iec-ieee-29148-requirements-model.md)
+- [ISO/IEC/IEEE 29148 要求品質チェックリスト](13-references/research/iso-iec-ieee-29148/iso-iec-ieee-29148-requirements-quality-checklist.md)
+- [ISO/IEC/IEEE 29148 トレーサビリティガイドライン](13-references/research/iso-iec-ieee-29148/iso-iec-ieee-29148-traceability-guideline.md)
+- [ISO/IEC/IEEE 42010 アーキテクチャ記述ガイドライン](13-references/research/iso-iec-ieee-42010/iso-iec-ieee-42010-architecture-description-guideline.md)
+- [KerMLガイドライン](13-references/research/kerml/kerml-guideline.md)
+- [SysMLモデリングガイドライン](13-references/research/sysml/sysml-modeling-guideline.md)
+- [プロンプト資料](13-references/research/prompts/prompts.md)
+
+## 文書の追加・更新
+
+- 文書は推奨構成の目的に合う領域へ配置し、追加時にはこの案内のリンクも更新してください。
+- 正式な要求・設計・運用仕様は各領域に正本を置き、`12-work/` の作業資料や `13-references/` の参考資料には正本を複製せず参照を記載してください。
+- 提案・作業中・承認済みなどの状態を明確にし、廃止・置換した文書は履歴を保ったうえで `archive/` に整理してください。
+- 参照資料を扱う場合は出典と適用範囲を明記し、参照元の内容と本リポジトリ独自の標準・推奨事項を区別してください。
