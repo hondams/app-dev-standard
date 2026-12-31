@@ -52,7 +52,7 @@ docs/
 │   ├── stakeholders/
 │   ├── requirements/
 │   │   ├── business-requirements/
-│   │   ├── user-requirements/
+│   │   ├── stakeholder-requirements/
 │   │   ├── functional-requirements/
 │   │   └── non-functional-requirements/
 │   ├── use-cases/
