@@ -44,6 +44,156 @@ flowchart TD
 
 図は代表的な参照先を示します。すべての参照を必須にするものではなく、スキーマ上の `*_ids` などはIDの形式を検証しますが、参照先の存在や参照先の種別までを単体で保証しません。横断的な参照整合性は別途検証が必要です。
 
+### 項目名つきER図
+
+次のER図は各モデルの主な項目と、スキーマで明示されたモデル間参照を示します。すべてのモデルは共通項目として `id`、`name`、`status`、`owner`、`version`、`created_at`、`updated_at`、任意の `description` を持ちます。`id` を主キーとして示しますが、ID参照はYAML上の論理参照であり、データベースの外部キー制約を意味しません。
+
+```mermaid
+erDiagram
+    PRODUCT_VISION {
+        string id PK
+        string purpose
+        text_list target_users
+        string problem
+        string value
+        object scope
+        object_list success_metrics
+        id_list stakeholder_ids
+    }
+    STAKEHOLDER {
+        string id PK
+        string stakeholder_type
+        text_list roles
+        text_list responsibilities
+        text_list interests
+        text_list concerns
+        string authority
+        string contact_reference
+    }
+    NEED {
+        string id PK
+        string need_type
+        string statement
+        string expected_outcome
+        id_list stakeholder_ids
+        id_list source_ids
+        string priority
+        string rationale
+    }
+    ASSUMPTION {
+        string id PK
+        string statement
+        string rationale
+        string validation_method
+        id_list source_ids
+        id_list affected_entity_ids
+    }
+    CONSTRAINT {
+        string id PK
+        string statement
+        string scope
+        string category
+        string rationale
+        id_list source_ids
+        id_list affected_entity_ids
+    }
+    BUSINESS_PROCESS {
+        string id PK
+        string start_condition
+        string end_condition
+        object_list activities
+        id_list business_rule_ids
+        id_list requirement_ids
+    }
+    BUSINESS_RULE {
+        string id PK
+        string statement
+        text_list conditions
+        string category
+        string rationale
+        id_list source_ids
+        id_list requirement_ids
+    }
+    USE_CASE {
+        string id PK
+        id_list actor_ids
+        text_list preconditions
+        string trigger
+        text_list main_flow
+        object_list alternative_flows
+        object_list exception_flows
+        text_list postconditions
+        id_list requirement_ids
+    }
+    USER_STORY {
+        string id PK
+        string actor_id
+        string goal
+        string benefit
+        id_list requirement_ids
+        id_list acceptance_criterion_ids
+    }
+    REQUIREMENT {
+        string id PK
+        string statement
+        string level
+        string type
+        string subtype
+        string priority
+        string rationale
+        id_list source_ids
+        id_list stakeholder_ids
+        enum_list verification_methods
+    }
+    ACCEPTANCE_CRITERION {
+        string id PK
+        string statement
+        id_list requirement_ids
+        text_list conditions
+        string verification_method
+        object measurement
+    }
+    REQUIREMENT_RELATIONSHIP {
+        string id PK
+        object source
+        object target
+        string type
+        string rationale
+        id_list evidence_ids
+    }
+    REQUIREMENT_SPECIFICATION {
+        string id PK
+        string specification_type
+        string scope
+        id_list requirement_ids
+        text_list sections
+    }
+    REQUIREMENT_BASELINE {
+        string id PK
+        object_list requirements
+        string approved_by
+        datetime approved_at
+    }
+
+    PRODUCT_VISION }o--o{ STAKEHOLDER : stakeholder_ids
+    NEED }o--o{ STAKEHOLDER : stakeholder_ids
+    BUSINESS_PROCESS }o--o{ STAKEHOLDER : activities_responsible_stakeholder_ids
+    BUSINESS_PROCESS }o--o{ BUSINESS_RULE : business_rule_ids
+    BUSINESS_PROCESS }o--o{ REQUIREMENT : requirement_ids
+    BUSINESS_RULE }o--o{ REQUIREMENT : requirement_ids
+    USE_CASE }o--o{ STAKEHOLDER : actor_ids
+    USE_CASE }o--o{ REQUIREMENT : requirement_ids
+    USER_STORY }o--|| STAKEHOLDER : actor_id
+    USER_STORY }o--o{ REQUIREMENT : requirement_ids
+    USER_STORY }o--o{ ACCEPTANCE_CRITERION : acceptance_criterion_ids
+    ACCEPTANCE_CRITERION }o--o{ REQUIREMENT : requirement_ids
+    REQUIREMENT }o--o{ STAKEHOLDER : stakeholder_ids
+    REQUIREMENT_SPECIFICATION }o--o{ REQUIREMENT : requirement_ids
+    REQUIREMENT_BASELINE }o--o{ REQUIREMENT : requirements_id_and_version
+```
+
+`object` と `object_list` の内訳は、`scope` が `in_scope` / `out_of_scope`、`success_metrics` の各要素が `name` / `target` / `measurement_method`、`activities` の各要素が `name` / `responsible_stakeholder_ids` / `description`、各フロー要素が `name` / `condition` / `steps`、`measurement` が `metric` / `operator` / `value` / `unit` / `conditions` / `period`、ベースラインの `requirements` の各要素が `id` / `version` です。要求関係の `source` と `target` はそれぞれ `entity_type` / `entity_id` を持つ多態的な参照のため、図では特定のモデルへの外部キーとして結んでいません。`source_ids` や `affected_entity_ids` も参照先の種別が固定されないため、個別の関連線を省略しています。
+
 ## 3. 共通構造
 
 各モデルは共通メタデータを持ちます。
