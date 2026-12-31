@@ -194,6 +194,10 @@ docs/
 
 現在このリポジトリの `docs/` で整備されているのは、主に `13-references/research/` 以下の調査・参照資料です。上記の他の領域は、今後それぞれの文書が必要になった時点で作成します。
 
+### 製品・要求モデル
+
+- [製品・要求データモデル](01-product/product-data-model.md)
+
 ### アプリケーション開発標準に関する調査資料
 
 - [開発フェーズ](13-references/research/app-dev-standard/0.app-dev-phases.md)
