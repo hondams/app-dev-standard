@@ -4,6 +4,8 @@
 
 文書と機械可読な設計情報の配置は、[文書・設計データ管理規約](00-governance/document-management.md)に従います。`docs/` には人が読むMarkdownを置き、設計情報の正本となるYAMLと検証用スキーマはリポジトリ直下の `design-model/` と `schemas/` で管理します。YAMLから生成したMarkdownは、対応する文書領域の `generated/` に置きます。
 
+製品・要求モデルに利用できるスキーマと命名規約は、[製品・要求モデルのスキーマ](../schemas/design-model/01-product/README.md)を参照してください。
+
 ## 推奨する構成
 
 今後は、[docs の構成ガイド](13-references/research/app-dev-standard/docs-structure.md)の「最もおすすめする docs フォルダ構成」に沿って、文書の目的ごとに以下の領域を整備します。必要な文書・フォルダから段階的に作成し、まだ存在しない領域を作成済みとして扱わないでください。

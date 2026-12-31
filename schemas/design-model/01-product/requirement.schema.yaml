@@ -1,0 +1,29 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Requirement
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [statement, level, type, priority]
+properties:
+  statement:
+    $ref: "common.schema.yaml#/$defs/text"
+  level:
+    enum: [business, stakeholder, system, system-element, software, component]
+  type:
+    enum: [functional, performance, usability, reliability, availability, security, safety, maintainability, portability, compatibility, interface, data, operational, regulatory, environmental, resource, scalability, interoperability, constraint, other]
+  subtype:
+    $ref: "common.schema.yaml#/$defs/text"
+  priority:
+    $ref: "common.schema.yaml#/$defs/priority"
+  rationale:
+    $ref: "common.schema.yaml#/$defs/text"
+  source_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+  stakeholder_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+  verification_methods:
+    type: array
+    items:
+      enum: [test, analysis, inspection, demonstration]
+    uniqueItems: true
+unevaluatedProperties: false

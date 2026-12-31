@@ -1,0 +1,41 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Use case
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [actor_ids, preconditions, trigger, main_flow, postconditions]
+properties:
+  actor_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+    minItems: 1
+  preconditions:
+    $ref: "common.schema.yaml#/$defs/text-list"
+  trigger:
+    $ref: "common.schema.yaml#/$defs/text"
+  main_flow:
+    $ref: "common.schema.yaml#/$defs/text-list"
+    minItems: 1
+  alternative_flows:
+    $ref: "#/$defs/flows"
+  exception_flows:
+    $ref: "#/$defs/flows"
+  postconditions:
+    $ref: "common.schema.yaml#/$defs/text-list"
+  requirement_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+$defs:
+  flows:
+    type: array
+    items:
+      type: object
+      required: [name, condition, steps]
+      properties:
+        name:
+          $ref: "common.schema.yaml#/$defs/text"
+        condition:
+          $ref: "common.schema.yaml#/$defs/text"
+        steps:
+          $ref: "common.schema.yaml#/$defs/text-list"
+          minItems: 1
+      additionalProperties: false
+unevaluatedProperties: false

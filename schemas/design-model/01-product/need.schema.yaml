@@ -1,0 +1,32 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Business or stakeholder need
+type: object
+required: [need_type, statement, expected_outcome]
+properties:
+  need_type:
+    enum: [business, stakeholder]
+  statement:
+    $ref: "common.schema.yaml#/$defs/text"
+  expected_outcome:
+    $ref: "common.schema.yaml#/$defs/text"
+  stakeholder_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+  source_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+  priority:
+    $ref: "common.schema.yaml#/$defs/priority"
+  rationale:
+    $ref: "common.schema.yaml#/$defs/text"
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+  - if:
+      properties:
+        need_type:
+          const: stakeholder
+      required: [need_type]
+    then:
+      required: [stakeholder_ids]
+      properties:
+        stakeholder_ids:
+          minItems: 1
+unevaluatedProperties: false

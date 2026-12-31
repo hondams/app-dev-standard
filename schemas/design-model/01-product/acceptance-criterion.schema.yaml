@@ -1,0 +1,34 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Acceptance criterion
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [statement, requirement_ids, conditions, verification_method]
+properties:
+  statement:
+    $ref: "common.schema.yaml#/$defs/text"
+  requirement_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+    minItems: 1
+  conditions:
+    $ref: "common.schema.yaml#/$defs/text-list"
+  verification_method:
+    $ref: "common.schema.yaml#/$defs/text"
+  measurement:
+    type: object
+    required: [metric, operator, value, unit, conditions]
+    properties:
+      metric:
+        $ref: "common.schema.yaml#/$defs/text"
+      operator:
+        enum: [eq, lt, le, gt, ge]
+      value:
+        type: number
+      unit:
+        $ref: "common.schema.yaml#/$defs/text"
+      conditions:
+        $ref: "common.schema.yaml#/$defs/text"
+      period:
+        $ref: "common.schema.yaml#/$defs/text"
+    additionalProperties: false
+unevaluatedProperties: false

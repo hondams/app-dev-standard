@@ -1,0 +1,18 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Assumption
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [statement, rationale]
+properties:
+  statement:
+    $ref: "common.schema.yaml#/$defs/text"
+  rationale:
+    $ref: "common.schema.yaml#/$defs/text"
+  validation_method:
+    $ref: "common.schema.yaml#/$defs/text"
+  source_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+  affected_entity_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+unevaluatedProperties: false

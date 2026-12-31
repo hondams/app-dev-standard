@@ -1,0 +1,23 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Stakeholder
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [stakeholder_type, roles]
+properties:
+  stakeholder_type:
+    enum: [person, organization, role, group]
+  roles:
+    $ref: "common.schema.yaml#/$defs/text-list"
+    minItems: 1
+  responsibilities:
+    $ref: "common.schema.yaml#/$defs/text-list"
+  interests:
+    $ref: "common.schema.yaml#/$defs/text-list"
+  concerns:
+    $ref: "common.schema.yaml#/$defs/text-list"
+  authority:
+    $ref: "common.schema.yaml#/$defs/text"
+  contact_reference:
+    $ref: "common.schema.yaml#/$defs/text"
+unevaluatedProperties: false

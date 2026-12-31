@@ -1,0 +1,18 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: User story
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [actor_id, goal, benefit]
+properties:
+  actor_id:
+    $ref: "common.schema.yaml#/$defs/id"
+  goal:
+    $ref: "common.schema.yaml#/$defs/text"
+  benefit:
+    $ref: "common.schema.yaml#/$defs/text"
+  requirement_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+  acceptance_criterion_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+unevaluatedProperties: false

@@ -1,0 +1,17 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Requirement specification
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [specification_type, scope, requirement_ids]
+properties:
+  specification_type:
+    enum: [business, stakeholder, system, software, other]
+  scope:
+    $ref: "common.schema.yaml#/$defs/text"
+  requirement_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+    minItems: 1
+  sections:
+    $ref: "common.schema.yaml#/$defs/text-list"
+unevaluatedProperties: false

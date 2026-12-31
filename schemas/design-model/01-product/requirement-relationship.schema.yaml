@@ -1,0 +1,39 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: Requirement relationship
+type: object
+allOf:
+  - $ref: "common.schema.yaml#/$defs/metadata"
+required: [source, target, type]
+properties:
+  source:
+    $ref: "#/$defs/endpoint"
+  target:
+    $ref: "#/$defs/endpoint"
+  type:
+    enum: [derived-from, refined-from, decomposed-from, allocated-to, realized-by, verified-by, validated-by, justified-by, constrained-by, depends-on, conflicts-with, duplicates, supersedes, related-to]
+  rationale:
+    $ref: "common.schema.yaml#/$defs/text"
+  evidence_ids:
+    $ref: "common.schema.yaml#/$defs/id-list"
+anyOf:
+  - properties:
+      source:
+        properties:
+          entity_type:
+            const: requirement
+  - properties:
+      target:
+        properties:
+          entity_type:
+            const: requirement
+$defs:
+  endpoint:
+    type: object
+    required: [entity_type, entity_id]
+    properties:
+      entity_type:
+        $ref: "common.schema.yaml#/$defs/text"
+      entity_id:
+        $ref: "common.schema.yaml#/$defs/id"
+    additionalProperties: false
+unevaluatedProperties: false

@@ -22,17 +22,22 @@
 
 ```text
 design-model/
+├── 01-product/
 ├── 02-architecture/
 ├── 03-design/
 └── 04-specifications/
 
 schemas/
 └── design-model/
+    ├── 01-product/
     ├── 02-architecture/
     ├── 03-design/
     └── 04-specifications/
 
 docs/
+├── 01-product/
+│   ├── （人が作成するMarkdown）
+│   └── generated/
 ├── 02-architecture/
 │   ├── （人が作成するMarkdown）
 │   └── generated/
@@ -45,6 +50,8 @@ docs/
 ```
 
 必要な領域や下位フォルダーだけを作成し、将来使う予定の空フォルダーを先行して作成する必要はありません。設計情報の分類は、`docs/` の各領域が扱う内容に合わせます。
+
+製品・要求モデルのスキーマ一覧と、対応するYAML・生成Markdownの命名規約は[製品・要求モデルのスキーマ](../../schemas/design-model/01-product/README.md)を参照してください。
 
 ## 4. 正本と参照
 
