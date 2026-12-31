@@ -2,6 +2,8 @@
 
 このディレクトリでは、ソフトウェア開発標準、開発プロセス、成果物、AIエージェント開発、および関連する国際規格・技術資料を管理します。
 
+文書と機械可読な設計情報の配置は、[文書・設計データ管理規約](00-governance/document-management.md)に従います。`docs/` には人が読むMarkdownを置き、設計情報の正本となるYAMLと検証用スキーマはリポジトリ直下の `design-model/` と `schemas/` で管理します。YAMLから生成したMarkdownは、対応する文書領域の `generated/` に置きます。
+
 ## 推奨する構成
 
 今後は、[docs の構成ガイド](13-references/research/app-dev-standard/docs-structure.md)の「最もおすすめする docs フォルダ構成」に沿って、文書の目的ごとに以下の領域を整備します。必要な文書・フォルダから段階的に作成し、まだ存在しない領域を作成済みとして扱わないでください。
@@ -25,6 +27,166 @@
 | `archive/` | 廃止・置換済みの資料 |
 
 これらは個別の開発プロジェクトで利用する推奨構成です。すべての領域を最初から作る必要はありません。正式な仕様の正本を一か所に定め、提案・作業中の資料や参考資料と混同しないようにしてください。AIツールが自動で読み込む指示・設定ファイルは、`docs/` 内の説明文書とは分け、各ツールが認識する場所に配置します。
+
+### 推奨ディレクトリ構成例
+
+以下は、[docs の構成ガイド](13-references/research/app-dev-standard/docs-structure.md)に基づく、中〜大規模・AI並列開発に対応した配置例です。このリポジトリに現在存在する構成を示すものではありません。プロジェクトの規模と必要性に応じて、必要な文書・フォルダから段階的に整備してください。構成の設計意図や詳細な運用ルールは、構成ガイドを参照してください。
+
+```text
+docs/
+│
+├── README.md
+│
+├── 00-governance/                  # 00. プロジェクト統治
+│   ├── project-charter.md
+│   ├── development-principles.md
+│   ├── engineering-standards.md
+│   ├── coding-standards.md
+│   ├── security-policy.md
+│   ├── change-management.md
+│   ├── document-management.md
+│   └── quality-policy.md
+│
+├── 01-product/                     # 01. 製品・要求管理
+│   ├── vision/
+│   ├── stakeholders/
+│   ├── requirements/
+│   │   ├── business-requirements/
+│   │   ├── user-requirements/
+│   │   ├── functional-requirements/
+│   │   └── non-functional-requirements/
+│   ├── use-cases/
+│   ├── user-stories/
+│   ├── business-rules/
+│   └── acceptance-criteria/
+│
+├── 02-architecture/                # 02. アーキテクチャ
+│   ├── architecture-overview.md
+│   ├── generated/                   # 設計情報から生成したMarkdown
+│   ├── principles/
+│   ├── system-context/
+│   ├── logical-architecture/
+│   ├── application-architecture/
+│   ├── infrastructure-architecture/
+│   ├── data-architecture/
+│   ├── security-architecture/
+│   ├── integration-architecture/
+│   ├── deployment-architecture/
+│   └── decisions/                  # ADR
+│
+├── 03-design/                      # 03. 技術設計
+│   ├── generated/                   # 設計情報から生成したMarkdown
+│   ├── module-design/
+│   ├── component-design/
+│   ├── api-design/
+│   ├── database-design/
+│   ├── ui-ux-design/
+│   ├── interface-design/
+│   ├── algorithm-design/
+│   └── data-flow-design/
+│
+├── 04-specifications/              # 04. 仕様・技術リファレンス
+│   ├── generated/                   # 設計情報から生成したMarkdown
+│   ├── api/
+│   ├── database/
+│   ├── data-models/
+│   ├── interfaces/
+│   ├── configuration/
+│   ├── error-codes/
+│   ├── events/
+│   └── protocols/
+│
+├── 05-development/                 # 05. 開発管理
+│   ├── development-environment/
+│   ├── setup-guides/
+│   ├── build-guides/
+│   ├── coding-guides/
+│   ├── branching-strategy.md
+│   ├── git-workflow.md
+│   ├── pull-request-policy.md
+│   ├── code-review-policy.md
+│   ├── parallel-development/
+│   └── implementation-guides/
+│
+├── 06-quality/                     # 06. 品質保証
+│   ├── quality-standards/
+│   ├── test-strategy/
+│   ├── test-plans/
+│   ├── test-cases/
+│   ├── test-data/
+│   ├── automation/
+│   ├── security-testing/
+│   ├── performance-testing/
+│   ├── accessibility-testing/
+│   ├── quality-gates/
+│   └── verification-results/
+│
+├── 07-release/                     # 07. リリース管理
+│   ├── release-strategy.md
+│   ├── release-plans/
+│   ├── deployment-guides/
+│   ├── migration-guides/
+│   ├── rollback-guides/
+│   └── release-notes/
+│
+├── 08-operations/                  # 08. 運用・保守
+│   ├── operations-guides/
+│   ├── runbooks/
+│   ├── monitoring/
+│   ├── logging/
+│   ├── backup-recovery/
+│   ├── incident-management/
+│   ├── troubleshooting/
+│   └── maintenance/
+│
+├── 09-project-management/          # 09. プロジェクト管理
+│   ├── roadmap/
+│   ├── milestones/
+│   ├── schedules/
+│   ├── risks/
+│   ├── issues/
+│   ├── dependencies/
+│   └── reports/
+│
+├── 10-ai-development/              # 10. AI開発管理
+│   ├── ai-development-policy.md
+│   ├── agent-governance.md
+│   ├── agent-roles/
+│   ├── agent-responsibilities/
+│   ├── agent-coordination/
+│   ├── context-management/
+│   ├── task-delegation/
+│   ├── parallel-execution/
+│   ├── conflict-resolution/
+│   ├── verification-policy/
+│   ├── human-approval/
+│   └── evaluation/
+│
+├── 11-guides/                      # 11. 利用・学習ガイド
+│   ├── tutorials/
+│   ├── how-to/
+│   ├── explanations/
+│   └── troubleshooting/
+│
+├── 12-work/                        # 12. 個別開発作業
+│   ├── epics/
+│   ├── features/
+│   ├── tasks/
+│   ├── plans/
+│   ├── research/
+│   ├── proposals/
+│   └── reviews/
+│
+├── 13-references/                  # 13. 外部・内部参照資料
+│   ├── external-standards/
+│   ├── technical-references/
+│   ├── research/
+│   └── glossary/
+│
+└── archive/                        # 廃止・保存資料
+    ├── deprecated/
+    └── superseded/
+```
 
 ## 現在の資料
 
@@ -69,6 +231,7 @@
 ## 文書の追加・更新
 
 - 文書は推奨構成の目的に合う領域へ配置し、追加時にはこの案内のリンクも更新してください。
+- 設計情報のYAML、スキーマ、生成Markdownの配置・更新・検証には、[文書・設計データ管理規約](00-governance/document-management.md)を適用してください。
 - 正式な要求・設計・運用仕様は各領域に正本を置き、`12-work/` の作業資料や `13-references/` の参考資料には正本を複製せず参照を記載してください。
 - 提案・作業中・承認済みなどの状態を明確にし、廃止・置換した文書は履歴を保ったうえで `archive/` に整理してください。
 - 参照資料を扱う場合は出典と適用範囲を明記し、参照元の内容と本リポジトリ独自の標準・推奨事項を区別してください。

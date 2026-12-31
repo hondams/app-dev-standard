@@ -1,0 +1,6 @@
+{
+    "chat.defaultConfiguration": {
+        "approvals": "assisted",
+        "mode": "autopilot"
+    }
+}
